@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:31:23+05:30",
+  "updated_at": "2026-11-30T17:01:08+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN30NOV26FUT",
     "price_per_10g": 126149.0
@@ -19,7 +19,7 @@
       "per_10g_999": 134243,
       "seller_gold_value": 125300,
       "seller_making": 4511,
-      "price_checked_at": "2026-11-30T16:31:23+05:30",
+      "price_checked_at": "2026-11-30T17:01:08+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,8 +34,24 @@
       "markup_pct": 4.7,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-11-30T16:31:23+05:30",
+      "price_checked_at": "2026-11-30T17:01:08+05:30",
       "vs_lowest": 1839
+    },
+    {
+      "seller": "Joyalukkas",
+      "product": "10g 24K Flower Gold Bar",
+      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
+      "weight_g": 10.0,
+      "purity": 999.0,
+      "final_price": 136085,
+      "gold_value": 126149,
+      "markup": 5972,
+      "markup_pct": 4.7,
+      "gst": 3964,
+      "per_10g_999": 136085,
+      "in_stock": true,
+      "price_checked_at": "2026-11-30T17:01:08+05:30",
+      "vs_lowest": 1842
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -51,7 +67,7 @@
       "per_10g_999": 136503,
       "seller_gold_value": 127430,
       "seller_making": 5098,
-      "price_checked_at": "2026-11-30T16:31:23+05:30",
+      "price_checked_at": "2026-11-30T17:01:08+05:30",
       "vs_lowest": 2260
     },
     {
@@ -69,24 +85,8 @@
       "seller_gold_value": 126110,
       "seller_making": 6306,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-11-30T16:31:23+05:30",
+      "price_checked_at": "2026-11-30T17:01:08+05:30",
       "vs_lowest": 2694
-    },
-    {
-      "seller": "Joyalukkas",
-      "product": "10g 24K Flower Gold Bar",
-      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
-      "weight_g": 10.0,
-      "purity": 999.0,
-      "final_price": 137253,
-      "gold_value": 126149,
-      "markup": 7106,
-      "markup_pct": 5.6,
-      "gst": 3998,
-      "per_10g_999": 137253,
-      "in_stock": true,
-      "price_checked_at": "2026-11-30T16:31:23+05:30",
-      "vs_lowest": 3010
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -100,7 +100,7 @@
       "markup_pct": 7.5,
       "gst": 4073,
       "per_10g_999": 139704,
-      "price_checked_at": "2026-11-30T16:31:23+05:30",
+      "price_checked_at": "2026-11-30T17:01:08+05:30",
       "vs_lowest": 5461
     }
   ],
