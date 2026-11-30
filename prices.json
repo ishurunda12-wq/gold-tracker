@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T14:31:33+05:30",
+  "updated_at": "2026-11-30T15:01:10+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN30NOV26FUT",
-    "price_per_10g": 125800.0
+    "price_per_10g": 125500.0
   },
   "sellers": [
     {
@@ -11,15 +11,15 @@
       "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 134879,
-      "gold_value": 125296,
-      "markup": 5654,
-      "markup_pct": 4.5,
-      "gst": 3929,
-      "per_10g_999": 135421,
-      "seller_gold_value": 126400,
-      "seller_making": 4550,
-      "price_checked_at": "2026-11-30T14:31:33+05:30",
+      "final_price": 133705,
+      "gold_value": 124997,
+      "markup": 4813,
+      "markup_pct": 3.9,
+      "gst": 3894,
+      "per_10g_999": 134243,
+      "seller_gold_value": 125300,
+      "seller_making": 4511,
+      "price_checked_at": "2026-11-30T15:01:10+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,13 +29,30 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135537,
-      "gold_value": 125296,
-      "markup": 6293,
-      "markup_pct": 5.0,
+      "gold_value": 124997,
+      "markup": 6592,
+      "markup_pct": 5.3,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-11-30T14:31:33+05:30",
-      "vs_lowest": 661
+      "price_checked_at": "2026-11-30T15:01:10+05:30",
+      "vs_lowest": 1839
+    },
+    {
+      "seller": "Kalyan Jewellers (Candere)",
+      "product": "10g 24K Swastik Gold Coin",
+      "url": "https://www.candere.com/10-gram-24k-swastik-gold-coin.html",
+      "weight_g": 10.0,
+      "purity": 999.0,
+      "final_price": 136503,
+      "gold_value": 125500,
+      "markup": 7027,
+      "markup_pct": 5.6,
+      "gst": 3976,
+      "per_10g_999": 136503,
+      "seller_gold_value": 127430,
+      "seller_making": 5098,
+      "price_checked_at": "2026-11-30T15:01:10+05:30",
+      "vs_lowest": 2260
     },
     {
       "seller": "Senco Gold",
@@ -44,16 +61,16 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 136389,
-      "gold_value": 125296,
-      "markup": 7120,
-      "markup_pct": 5.7,
+      "gold_value": 124997,
+      "markup": 7419,
+      "markup_pct": 5.9,
       "gst": 3972,
       "per_10g_999": 136937,
       "seller_gold_value": 126110,
       "seller_making": 6306,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-11-30T14:31:33+05:30",
-      "vs_lowest": 1516
+      "price_checked_at": "2026-11-30T15:01:10+05:30",
+      "vs_lowest": 2694
     },
     {
       "seller": "Joyalukkas",
@@ -62,31 +79,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137253,
-      "gold_value": 125800,
-      "markup": 7455,
-      "markup_pct": 5.9,
+      "gold_value": 125500,
+      "markup": 7755,
+      "markup_pct": 6.2,
       "gst": 3998,
       "per_10g_999": 137253,
       "in_stock": true,
-      "price_checked_at": "2026-11-30T14:31:33+05:30",
-      "vs_lowest": 1832
-    },
-    {
-      "seller": "Kalyan Jewellers (Candere)",
-      "product": "10g 24K Swastik Gold Coin",
-      "url": "https://www.candere.com/10-gram-24k-swastik-gold-coin.html",
-      "weight_g": 10.0,
-      "purity": 999.0,
-      "final_price": 137671,
-      "gold_value": 125800,
-      "markup": 7861,
-      "markup_pct": 6.2,
-      "gst": 4010,
-      "per_10g_999": 137671,
-      "seller_gold_value": 128520,
-      "seller_making": 5142,
-      "price_checked_at": "2026-11-30T14:31:33+05:30",
-      "vs_lowest": 2250
+      "price_checked_at": "2026-11-30T15:01:10+05:30",
+      "vs_lowest": 3010
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -95,13 +95,13 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 139830,
-      "gold_value": 125913,
-      "markup": 9844,
-      "markup_pct": 7.8,
+      "gold_value": 125613,
+      "markup": 10144,
+      "markup_pct": 8.1,
       "gst": 4073,
       "per_10g_999": 139704,
-      "price_checked_at": "2026-11-30T14:31:33+05:30",
-      "vs_lowest": 4283
+      "price_checked_at": "2026-11-30T15:01:10+05:30",
+      "vs_lowest": 5461
     }
   ],
   "link_only": [
