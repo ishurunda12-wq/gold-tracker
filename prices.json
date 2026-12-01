@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T10:31:32+05:30",
+  "updated_at": "2026-12-01T11:01:13+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 124991.0
+    "price_per_10g": 124896.0
   },
   "sellers": [
     {
@@ -11,16 +11,32 @@
       "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 133705,
-      "gold_value": 124491,
-      "markup": 5320,
-      "markup_pct": 4.3,
-      "gst": 3894,
-      "per_10g_999": 134243,
-      "seller_gold_value": 125300,
-      "seller_making": 4511,
-      "price_checked_at": "2026-12-01T10:31:32+05:30",
+      "final_price": 132105,
+      "gold_value": 124396,
+      "markup": 3861,
+      "markup_pct": 3.1,
+      "gst": 3848,
+      "per_10g_999": 132636,
+      "seller_gold_value": 123800,
+      "seller_making": 4457,
+      "price_checked_at": "2026-12-01T11:01:13+05:30",
       "vs_lowest": 0
+    },
+    {
+      "seller": "Joyalukkas",
+      "product": "10g 24K Flower Gold Bar",
+      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
+      "weight_g": 10.0,
+      "purity": 999.0,
+      "final_price": 134971,
+      "gold_value": 124896,
+      "markup": 6144,
+      "markup_pct": 4.9,
+      "gst": 3931,
+      "per_10g_999": 134971,
+      "in_stock": true,
+      "price_checked_at": "2026-12-01T11:01:13+05:30",
+      "vs_lowest": 2335
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -29,15 +45,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 135390,
-      "gold_value": 124991,
-      "markup": 6456,
+      "gold_value": 124896,
+      "markup": 6551,
       "markup_pct": 5.2,
       "gst": 3943,
       "per_10g_999": 135390,
       "seller_gold_value": 126390,
       "seller_making": 5057,
-      "price_checked_at": "2026-12-01T10:31:32+05:30",
-      "vs_lowest": 1147
+      "price_checked_at": "2026-12-01T11:01:13+05:30",
+      "vs_lowest": 2754
     },
     {
       "seller": "BlueStone",
@@ -46,29 +62,13 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135537,
-      "gold_value": 124491,
-      "markup": 7099,
-      "markup_pct": 5.7,
+      "gold_value": 124396,
+      "markup": 7193,
+      "markup_pct": 5.8,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-12-01T10:31:32+05:30",
-      "vs_lowest": 1839
-    },
-    {
-      "seller": "Joyalukkas",
-      "product": "10g 24K Flower Gold Bar",
-      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
-      "weight_g": 10.0,
-      "purity": 999.0,
-      "final_price": 136085,
-      "gold_value": 124991,
-      "markup": 7130,
-      "markup_pct": 5.7,
-      "gst": 3964,
-      "per_10g_999": 136085,
-      "in_stock": true,
-      "price_checked_at": "2026-12-01T10:31:32+05:30",
-      "vs_lowest": 1842
+      "price_checked_at": "2026-12-01T11:01:13+05:30",
+      "vs_lowest": 3446
     },
     {
       "seller": "Senco Gold",
@@ -77,16 +77,16 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 136389,
-      "gold_value": 124491,
-      "markup": 7926,
+      "gold_value": 124396,
+      "markup": 8021,
       "markup_pct": 6.4,
       "gst": 3972,
       "per_10g_999": 136937,
       "seller_gold_value": 126110,
       "seller_making": 6306,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-01T10:31:32+05:30",
-      "vs_lowest": 2694
+      "price_checked_at": "2026-12-01T11:01:13+05:30",
+      "vs_lowest": 4301
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -94,14 +94,14 @@
       "url": "https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
       "weight_g": 10.0,
       "purity": 999.9,
-      "final_price": 139830,
-      "gold_value": 125104,
-      "markup": 10654,
-      "markup_pct": 8.5,
-      "gst": 4073,
-      "per_10g_999": 139704,
-      "price_checked_at": "2026-12-01T10:31:32+05:30",
-      "vs_lowest": 5461
+      "final_price": 138160,
+      "gold_value": 125009,
+      "markup": 9127,
+      "markup_pct": 7.3,
+      "gst": 4024,
+      "per_10g_999": 138036,
+      "price_checked_at": "2026-12-01T11:01:13+05:30",
+      "vs_lowest": 5400
     }
   ],
   "link_only": [
