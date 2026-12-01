@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T00:01:16+05:30",
+  "updated_at": "2026-12-02T00:31:32+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 124300.0
@@ -19,7 +19,7 @@
       "per_10g_999": 132636,
       "seller_gold_value": 123800,
       "seller_making": 4457,
-      "price_checked_at": "2026-12-02T00:01:16+05:30",
+      "price_checked_at": "2026-12-02T00:31:32+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,7 +34,7 @@
       "markup_pct": 5.3,
       "gst": 3912,
       "per_10g_999": 134839,
-      "price_checked_at": "2026-12-02T00:01:16+05:30",
+      "price_checked_at": "2026-12-02T00:31:32+05:30",
       "vs_lowest": 2203
     },
     {
@@ -51,7 +51,7 @@
       "per_10g_999": 135390,
       "seller_gold_value": 126390,
       "seller_making": 5057,
-      "price_checked_at": "2026-12-02T00:01:16+05:30",
+      "price_checked_at": "2026-12-02T00:31:32+05:30",
       "vs_lowest": 2754
     },
     {
@@ -67,7 +67,7 @@
       "gst": 3972,
       "per_10g_999": 136374,
       "in_stock": true,
-      "price_checked_at": "2026-12-02T00:01:16+05:30",
+      "price_checked_at": "2026-12-02T00:31:32+05:30",
       "vs_lowest": 3738
     },
     {
@@ -85,7 +85,7 @@
       "seller_gold_value": 125680,
       "seller_making": 6284,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-02T00:01:16+05:30",
+      "price_checked_at": "2026-12-02T00:31:32+05:30",
       "vs_lowest": 3833
     },
     {
@@ -101,6 +101,7 @@
       "gst": 4024,
       "per_10g_999": 138036,
       "price_checked_at": "2026-12-02T00:01:16+05:30",
+      "stale": true,
       "vs_lowest": 5400
     }
   ],
@@ -122,6 +123,11 @@
       "seller": "CaratLane",
       "error": "no price found on the page",
       "using_last_good_price": false
+    },
+    {
+      "seller": "MMTC-PAMP (via Flipkart)",
+      "error": "429 Client Error: Too Many Requests for url: https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
+      "using_last_good_price": true
     }
   ],
   "skipped": [],
