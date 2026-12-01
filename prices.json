@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T11:31:27+05:30",
+  "updated_at": "2026-12-01T12:01:13+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 124813.0
+    "price_per_10g": 125098.0
   },
   "sellers": [
     {
@@ -12,14 +12,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 132105,
-      "gold_value": 124313,
-      "markup": 3944,
-      "markup_pct": 3.2,
+      "gold_value": 124597,
+      "markup": 3660,
+      "markup_pct": 2.9,
       "gst": 3848,
       "per_10g_999": 132636,
       "seller_gold_value": 123800,
       "seller_making": 4457,
-      "price_checked_at": "2026-12-01T11:31:27+05:30",
+      "price_checked_at": "2026-12-01T12:01:13+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,12 +29,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 133115,
-      "gold_value": 124313,
-      "markup": 4925,
-      "markup_pct": 4.0,
+      "gold_value": 124597,
+      "markup": 4641,
+      "markup_pct": 3.7,
       "gst": 3877,
       "per_10g_999": 133650,
-      "price_checked_at": "2026-12-01T11:31:27+05:30",
+      "price_checked_at": "2026-12-01T12:01:13+05:30",
       "vs_lowest": 1014
     },
     {
@@ -44,13 +44,13 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 134971,
-      "gold_value": 124813,
-      "markup": 6227,
-      "markup_pct": 5.0,
+      "gold_value": 125098,
+      "markup": 5942,
+      "markup_pct": 4.7,
       "gst": 3931,
       "per_10g_999": 134971,
       "in_stock": true,
-      "price_checked_at": "2026-12-01T11:31:27+05:30",
+      "price_checked_at": "2026-12-01T12:01:13+05:30",
       "vs_lowest": 2335
     },
     {
@@ -60,14 +60,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 135390,
-      "gold_value": 124813,
-      "markup": 6634,
-      "markup_pct": 5.3,
+      "gold_value": 125098,
+      "markup": 6349,
+      "markup_pct": 5.1,
       "gst": 3943,
       "per_10g_999": 135390,
       "seller_gold_value": 126390,
       "seller_making": 5057,
-      "price_checked_at": "2026-12-01T11:31:27+05:30",
+      "price_checked_at": "2026-12-01T12:01:13+05:30",
       "vs_lowest": 2754
     },
     {
@@ -77,15 +77,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 136389,
-      "gold_value": 124313,
-      "markup": 8103,
-      "markup_pct": 6.5,
+      "gold_value": 124597,
+      "markup": 7819,
+      "markup_pct": 6.3,
       "gst": 3972,
       "per_10g_999": 136937,
       "seller_gold_value": 126110,
       "seller_making": 6306,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-01T11:31:27+05:30",
+      "price_checked_at": "2026-12-01T12:01:13+05:30",
       "vs_lowest": 4301
     },
     {
@@ -95,12 +95,12 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 138160,
-      "gold_value": 124925,
-      "markup": 9210,
-      "markup_pct": 7.4,
+      "gold_value": 125211,
+      "markup": 8925,
+      "markup_pct": 7.1,
       "gst": 4024,
       "per_10g_999": 138036,
-      "price_checked_at": "2026-12-01T11:31:27+05:30",
+      "price_checked_at": "2026-12-01T12:01:13+05:30",
       "vs_lowest": 5400
     }
   ],
