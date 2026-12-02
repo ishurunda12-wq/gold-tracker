@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T10:31:30+05:30",
+  "updated_at": "2026-12-02T11:01:10+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 124813.0
+    "price_per_10g": 125491.0
   },
   "sellers": [
     {
@@ -12,15 +12,31 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 131891,
-      "gold_value": 124313,
-      "markup": 3736,
-      "markup_pct": 3.0,
+      "gold_value": 124989,
+      "markup": 3061,
+      "markup_pct": 2.4,
       "gst": 3841,
       "per_10g_999": 132421,
       "seller_gold_value": 123600,
       "seller_making": 4450,
-      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "price_checked_at": "2026-12-02T11:01:10+05:30",
       "vs_lowest": 0
+    },
+    {
+      "seller": "Joyalukkas",
+      "product": "10g 24K Flower Gold Bar",
+      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
+      "weight_g": 10.0,
+      "purity": 999.0,
+      "final_price": 134275,
+      "gold_value": 125491,
+      "markup": 4873,
+      "markup_pct": 3.9,
+      "gst": 3911,
+      "per_10g_999": 134275,
+      "in_stock": true,
+      "price_checked_at": "2026-12-02T11:01:10+05:30",
+      "vs_lowest": 1854
     },
     {
       "seller": "BlueStone",
@@ -29,12 +45,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134299,
-      "gold_value": 124313,
-      "markup": 6074,
-      "markup_pct": 4.9,
+      "gold_value": 124989,
+      "markup": 5399,
+      "markup_pct": 4.3,
       "gst": 3912,
       "per_10g_999": 134839,
-      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "price_checked_at": "2026-12-02T11:01:10+05:30",
       "vs_lowest": 2418
     },
     {
@@ -44,31 +60,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 135390,
-      "gold_value": 124813,
-      "markup": 6634,
-      "markup_pct": 5.3,
+      "gold_value": 125491,
+      "markup": 5956,
+      "markup_pct": 4.7,
       "gst": 3943,
       "per_10g_999": 135390,
       "seller_gold_value": 126390,
       "seller_making": 5057,
-      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "price_checked_at": "2026-12-02T11:01:10+05:30",
       "vs_lowest": 2969
-    },
-    {
-      "seller": "Joyalukkas",
-      "product": "10g 24K Flower Gold Bar",
-      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
-      "weight_g": 10.0,
-      "purity": 999.0,
-      "final_price": 136374,
-      "gold_value": 124813,
-      "markup": 7589,
-      "markup_pct": 6.1,
-      "gst": 3972,
-      "per_10g_999": 136374,
-      "in_stock": true,
-      "price_checked_at": "2026-12-02T10:31:30+05:30",
-      "vs_lowest": 3953
     },
     {
       "seller": "Senco Gold",
@@ -77,15 +77,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135923,
-      "gold_value": 124313,
-      "markup": 7651,
-      "markup_pct": 6.2,
+      "gold_value": 124989,
+      "markup": 6976,
+      "markup_pct": 5.6,
       "gst": 3959,
       "per_10g_999": 136469,
       "seller_gold_value": 125680,
       "seller_making": 6284,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "price_checked_at": "2026-12-02T11:01:10+05:30",
       "vs_lowest": 4048
     },
     {
@@ -94,14 +94,14 @@
       "url": "https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
       "weight_g": 10.0,
       "purity": 999.9,
-      "final_price": 138160,
-      "gold_value": 124925,
-      "markup": 9210,
-      "markup_pct": 7.4,
-      "gst": 4024,
-      "per_10g_999": 138036,
-      "price_checked_at": "2026-12-02T10:31:30+05:30",
-      "vs_lowest": 5615
+      "final_price": 137760,
+      "gold_value": 125604,
+      "markup": 8144,
+      "markup_pct": 6.5,
+      "gst": 4012,
+      "per_10g_999": 137636,
+      "price_checked_at": "2026-12-02T11:01:10+05:30",
+      "vs_lowest": 5215
     }
   ],
   "link_only": [
