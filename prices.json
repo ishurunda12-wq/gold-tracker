@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T10:01:10+05:30",
+  "updated_at": "2026-12-02T10:31:30+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 124815.0
+    "price_per_10g": 124813.0
   },
   "sellers": [
     {
@@ -11,15 +11,15 @@
       "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 132105,
-      "gold_value": 124315,
-      "markup": 3942,
-      "markup_pct": 3.2,
-      "gst": 3848,
-      "per_10g_999": 132636,
-      "seller_gold_value": 123800,
-      "seller_making": 4457,
-      "price_checked_at": "2026-12-02T10:01:10+05:30",
+      "final_price": 131891,
+      "gold_value": 124313,
+      "markup": 3736,
+      "markup_pct": 3.0,
+      "gst": 3841,
+      "per_10g_999": 132421,
+      "seller_gold_value": 123600,
+      "seller_making": 4450,
+      "price_checked_at": "2026-12-02T10:31:30+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,13 +29,13 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134299,
-      "gold_value": 124315,
-      "markup": 6072,
+      "gold_value": 124313,
+      "markup": 6074,
       "markup_pct": 4.9,
       "gst": 3912,
       "per_10g_999": 134839,
-      "price_checked_at": "2026-12-02T10:01:10+05:30",
-      "vs_lowest": 2203
+      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "vs_lowest": 2418
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -44,15 +44,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 135390,
-      "gold_value": 124815,
-      "markup": 6632,
+      "gold_value": 124813,
+      "markup": 6634,
       "markup_pct": 5.3,
       "gst": 3943,
       "per_10g_999": 135390,
       "seller_gold_value": 126390,
       "seller_making": 5057,
-      "price_checked_at": "2026-12-02T10:01:10+05:30",
-      "vs_lowest": 2754
+      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "vs_lowest": 2969
     },
     {
       "seller": "Joyalukkas",
@@ -61,14 +61,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 136374,
-      "gold_value": 124815,
-      "markup": 7587,
+      "gold_value": 124813,
+      "markup": 7589,
       "markup_pct": 6.1,
       "gst": 3972,
       "per_10g_999": 136374,
       "in_stock": true,
-      "price_checked_at": "2026-12-02T10:01:10+05:30",
-      "vs_lowest": 3738
+      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "vs_lowest": 3953
     },
     {
       "seller": "Senco Gold",
@@ -77,16 +77,16 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135923,
-      "gold_value": 124315,
-      "markup": 7649,
+      "gold_value": 124313,
+      "markup": 7651,
       "markup_pct": 6.2,
       "gst": 3959,
       "per_10g_999": 136469,
       "seller_gold_value": 125680,
       "seller_making": 6284,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-02T10:01:10+05:30",
-      "vs_lowest": 3833
+      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "vs_lowest": 4048
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -95,13 +95,13 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 138160,
-      "gold_value": 124927,
-      "markup": 9208,
+      "gold_value": 124925,
+      "markup": 9210,
       "markup_pct": 7.4,
       "gst": 4024,
       "per_10g_999": 138036,
-      "price_checked_at": "2026-12-02T10:01:10+05:30",
-      "vs_lowest": 5400
+      "price_checked_at": "2026-12-02T10:31:30+05:30",
+      "vs_lowest": 5615
     }
   ],
   "link_only": [
