@@ -1,27 +1,10 @@
 {
-  "updated_at": "2026-12-03T10:31:24+05:30",
+  "updated_at": "2026-12-03T11:01:17+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 126102.0
+    "price_per_10g": 126043.0
   },
   "sellers": [
-    {
-      "seller": "PC Jeweller",
-      "product": "10g 24K Floral Rectangular Gold Coin",
-      "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
-      "weight_g": 10.0,
-      "purity": 995.0,
-      "final_price": 133278,
-      "gold_value": 125597,
-      "markup": 3799,
-      "markup_pct": 3.0,
-      "gst": 3882,
-      "per_10g_999": 133814,
-      "seller_gold_value": 124900,
-      "seller_making": 4496,
-      "price_checked_at": "2026-12-03T10:31:24+05:30",
-      "vs_lowest": 0
-    },
     {
       "seller": "BlueStone",
       "product": "10g 24K Gold Coin",
@@ -29,13 +12,30 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134299,
-      "gold_value": 125597,
-      "markup": 4790,
-      "markup_pct": 3.8,
+      "gold_value": 125538,
+      "markup": 4849,
+      "markup_pct": 3.9,
       "gst": 3912,
       "per_10g_999": 134839,
-      "price_checked_at": "2026-12-03T10:31:24+05:30",
-      "vs_lowest": 1025
+      "price_checked_at": "2026-12-03T11:01:17+05:30",
+      "vs_lowest": 0
+    },
+    {
+      "seller": "PC Jeweller",
+      "product": "10g 24K Floral Rectangular Gold Coin",
+      "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
+      "weight_g": 10.0,
+      "purity": 995.0,
+      "final_price": 134345,
+      "gold_value": 125538,
+      "markup": 4894,
+      "markup_pct": 3.9,
+      "gst": 3913,
+      "per_10g_999": 134885,
+      "seller_gold_value": 125900,
+      "seller_making": 4532,
+      "price_checked_at": "2026-12-03T11:01:17+05:30",
+      "vs_lowest": 46
     },
     {
       "seller": "Senco Gold",
@@ -44,16 +44,16 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 136021,
-      "gold_value": 125597,
-      "markup": 6462,
-      "markup_pct": 5.1,
+      "gold_value": 125538,
+      "markup": 6521,
+      "markup_pct": 5.2,
       "gst": 3962,
       "per_10g_999": 136568,
       "seller_gold_value": 125770,
       "seller_making": 6289,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-03T10:31:24+05:30",
-      "vs_lowest": 2754
+      "price_checked_at": "2026-12-03T11:01:17+05:30",
+      "vs_lowest": 1729
     },
     {
       "seller": "Joyalukkas",
@@ -62,14 +62,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137371,
-      "gold_value": 126102,
-      "markup": 7268,
+      "gold_value": 126043,
+      "markup": 7327,
       "markup_pct": 5.8,
       "gst": 4001,
       "per_10g_999": 137371,
       "in_stock": true,
-      "price_checked_at": "2026-12-03T10:31:24+05:30",
-      "vs_lowest": 3557
+      "price_checked_at": "2026-12-03T11:01:17+05:30",
+      "vs_lowest": 2532
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -78,15 +78,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137789,
-      "gold_value": 126102,
-      "markup": 7674,
+      "gold_value": 126043,
+      "markup": 7733,
       "markup_pct": 6.1,
       "gst": 4013,
       "per_10g_999": 137789,
       "seller_gold_value": 128630,
       "seller_making": 5146,
-      "price_checked_at": "2026-12-03T10:31:24+05:30",
-      "vs_lowest": 3975
+      "price_checked_at": "2026-12-03T11:01:17+05:30",
+      "vs_lowest": 2950
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -95,13 +95,13 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 140020,
-      "gold_value": 126216,
-      "markup": 9726,
-      "markup_pct": 7.7,
+      "gold_value": 126157,
+      "markup": 9785,
+      "markup_pct": 7.8,
       "gst": 4078,
       "per_10g_999": 139894,
-      "price_checked_at": "2026-12-03T10:31:24+05:30",
-      "vs_lowest": 6080
+      "price_checked_at": "2026-12-03T11:01:17+05:30",
+      "vs_lowest": 5055
     }
   ],
   "link_only": [
