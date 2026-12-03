@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:01:07+05:30",
+  "updated_at": "2026-12-03T05:31:26+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 126492.0
@@ -19,7 +19,7 @@
       "per_10g_999": 133814,
       "seller_gold_value": 124900,
       "seller_making": 4496,
-      "price_checked_at": "2026-12-03T05:01:07+05:30",
+      "price_checked_at": "2026-12-03T05:31:26+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,7 +34,7 @@
       "markup_pct": 3.5,
       "gst": 3912,
       "per_10g_999": 134839,
-      "price_checked_at": "2026-12-03T05:01:07+05:30",
+      "price_checked_at": "2026-12-03T05:31:26+05:30",
       "vs_lowest": 1025
     },
     {
@@ -50,7 +50,7 @@
       "gst": 3953,
       "per_10g_999": 135732,
       "in_stock": true,
-      "price_checked_at": "2026-12-03T05:01:07+05:30",
+      "price_checked_at": "2026-12-03T05:31:26+05:30",
       "vs_lowest": 1918
     },
     {
@@ -67,7 +67,7 @@
       "per_10g_999": 136150,
       "seller_gold_value": 127100,
       "seller_making": 5085,
-      "price_checked_at": "2026-12-03T05:01:07+05:30",
+      "price_checked_at": "2026-12-03T05:31:26+05:30",
       "vs_lowest": 2336
     },
     {
@@ -85,7 +85,7 @@
       "seller_gold_value": 125770,
       "seller_making": 6289,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-03T05:01:07+05:30",
+      "price_checked_at": "2026-12-03T05:31:26+05:30",
       "vs_lowest": 2754
     },
     {
@@ -100,7 +100,7 @@
       "markup_pct": 6.2,
       "gst": 4032,
       "per_10g_999": 138315,
-      "price_checked_at": "2026-12-03T05:01:07+05:30",
+      "price_checked_at": "2026-12-03T05:31:26+05:30",
       "vs_lowest": 4501
     }
   ],
