@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T16:01:17+05:30",
+  "updated_at": "2026-12-03T16:31:32+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 128300.0
+    "price_per_10g": 128559.0
   },
   "sellers": [
     {
@@ -11,15 +11,15 @@
       "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 134345,
-      "gold_value": 127786,
-      "markup": 2646,
-      "markup_pct": 2.1,
-      "gst": 3913,
-      "per_10g_999": 134885,
-      "seller_gold_value": 125900,
-      "seller_making": 4532,
-      "price_checked_at": "2026-12-03T16:01:17+05:30",
+      "final_price": 135519,
+      "gold_value": 128044,
+      "markup": 3528,
+      "markup_pct": 2.8,
+      "gst": 3947,
+      "per_10g_999": 136064,
+      "seller_gold_value": 127000,
+      "seller_making": 4572,
+      "price_checked_at": "2026-12-03T16:31:32+05:30",
       "vs_lowest": 0
     },
     {
@@ -28,14 +28,14 @@
       "url": "https://www.bluestone.com/gold+coins/10-gram-24-kt-gold-coin~5923.html",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 135806,
-      "gold_value": 127786,
-      "markup": 4064,
-      "markup_pct": 3.2,
-      "gst": 3956,
-      "per_10g_999": 136352,
-      "price_checked_at": "2026-12-03T16:01:17+05:30",
-      "vs_lowest": 1467
+      "final_price": 136721,
+      "gold_value": 128044,
+      "markup": 4695,
+      "markup_pct": 3.7,
+      "gst": 3982,
+      "per_10g_999": 137271,
+      "price_checked_at": "2026-12-03T16:31:32+05:30",
+      "vs_lowest": 1207
     },
     {
       "seller": "Joyalukkas",
@@ -44,14 +44,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137371,
-      "gold_value": 128300,
-      "markup": 5070,
-      "markup_pct": 4.0,
+      "gold_value": 128559,
+      "markup": 4811,
+      "markup_pct": 3.7,
       "gst": 4001,
       "per_10g_999": 137371,
       "in_stock": true,
-      "price_checked_at": "2026-12-03T16:01:17+05:30",
-      "vs_lowest": 2486
+      "price_checked_at": "2026-12-03T16:31:32+05:30",
+      "vs_lowest": 1307
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -60,15 +60,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137789,
-      "gold_value": 128300,
-      "markup": 5476,
-      "markup_pct": 4.3,
+      "gold_value": 128559,
+      "markup": 5217,
+      "markup_pct": 4.1,
       "gst": 4013,
       "per_10g_999": 137789,
       "seller_gold_value": 128630,
       "seller_making": 5146,
-      "price_checked_at": "2026-12-03T16:01:17+05:30",
-      "vs_lowest": 2904
+      "price_checked_at": "2026-12-03T16:31:32+05:30",
+      "vs_lowest": 1725
     },
     {
       "seller": "Senco Gold",
@@ -76,17 +76,17 @@
       "url": "https://sencogoldanddiamonds.com/jewellery/10g-laxmi-24k-(995)-yellow-gold-precious-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 137308,
-      "gold_value": 127786,
-      "markup": 5522,
-      "markup_pct": 4.3,
-      "gst": 3999,
-      "per_10g_999": 137860,
-      "seller_gold_value": 126960,
-      "seller_making": 6348,
+      "final_price": 139244,
+      "gold_value": 128044,
+      "markup": 7144,
+      "markup_pct": 5.6,
+      "gst": 4056,
+      "per_10g_999": 139804,
+      "seller_gold_value": 128750,
+      "seller_making": 6438,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-03T16:01:17+05:30",
-      "vs_lowest": 2975
+      "price_checked_at": "2026-12-03T16:31:32+05:30",
+      "vs_lowest": 3740
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -95,13 +95,13 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 140020,
-      "gold_value": 128416,
-      "markup": 7526,
-      "markup_pct": 5.9,
+      "gold_value": 128675,
+      "markup": 7267,
+      "markup_pct": 5.6,
       "gst": 4078,
       "per_10g_999": 139894,
-      "price_checked_at": "2026-12-03T16:01:17+05:30",
-      "vs_lowest": 5009
+      "price_checked_at": "2026-12-03T16:31:32+05:30",
+      "vs_lowest": 3830
     }
   ],
   "link_only": [
