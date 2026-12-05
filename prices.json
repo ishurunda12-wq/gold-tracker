@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:01:03+05:30",
+  "updated_at": "2026-12-05T11:31:18+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 129511.0
@@ -20,39 +20,8 @@
       "seller_gold_value": 127020,
       "seller_making": 0,
       "in_stock": true,
-      "price_checked_at": "2026-12-05T11:01:03+05:30",
+      "price_checked_at": "2026-12-05T11:31:18+05:30",
       "vs_lowest": 0
-    },
-    {
-      "seller": "BlueStone",
-      "product": "10g 24K Gold Coin",
-      "url": "https://www.bluestone.com/gold+coins/10-gram-24-kt-gold-coin~5923.html",
-      "weight_g": 10.0,
-      "purity": 995.0,
-      "final_price": 135268,
-      "gold_value": 128992,
-      "markup": 2336,
-      "markup_pct": 1.8,
-      "gst": 3940,
-      "per_10g_999": 135812,
-      "price_checked_at": "2026-12-05T11:01:03+05:30",
-      "vs_lowest": 8792
-    },
-    {
-      "seller": "Joyalukkas",
-      "product": "10g 24K Flower Gold Bar",
-      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
-      "weight_g": 10.0,
-      "purity": 999.0,
-      "final_price": 136203,
-      "gold_value": 129511,
-      "markup": 2725,
-      "markup_pct": 2.1,
-      "gst": 3967,
-      "per_10g_999": 136203,
-      "in_stock": true,
-      "price_checked_at": "2026-12-05T11:01:03+05:30",
-      "vs_lowest": 9183
     },
     {
       "seller": "Senco Gold",
@@ -69,7 +38,7 @@
       "seller_gold_value": 126960,
       "seller_making": 6348,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-05T11:01:03+05:30",
+      "price_checked_at": "2026-12-05T11:31:18+05:30",
       "vs_lowest": 10840
     },
     {
@@ -86,8 +55,39 @@
       "per_10g_999": 139171,
       "seller_gold_value": 129900,
       "seller_making": 4676,
-      "price_checked_at": "2026-12-05T11:01:03+05:30",
+      "price_checked_at": "2026-12-05T11:31:18+05:30",
       "vs_lowest": 12151
+    },
+    {
+      "seller": "BlueStone",
+      "product": "10g 24K Gold Coin",
+      "url": "https://www.bluestone.com/gold+coins/10-gram-24-kt-gold-coin~5923.html",
+      "weight_g": 10.0,
+      "purity": 995.0,
+      "final_price": 140111,
+      "gold_value": 128992,
+      "markup": 7038,
+      "markup_pct": 5.5,
+      "gst": 4081,
+      "per_10g_999": 140674,
+      "price_checked_at": "2026-12-05T11:31:18+05:30",
+      "vs_lowest": 13654
+    },
+    {
+      "seller": "Joyalukkas",
+      "product": "10g 24K Flower Gold Bar",
+      "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
+      "weight_g": 10.0,
+      "purity": 999.0,
+      "final_price": 141398,
+      "gold_value": 129511,
+      "markup": 7769,
+      "markup_pct": 6.0,
+      "gst": 4118,
+      "per_10g_999": 141398,
+      "in_stock": true,
+      "price_checked_at": "2026-12-05T11:31:18+05:30",
+      "vs_lowest": 14378
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -103,7 +103,7 @@
       "per_10g_999": 141827,
       "seller_gold_value": 132400,
       "seller_making": 5297,
-      "price_checked_at": "2026-12-05T11:01:03+05:30",
+      "price_checked_at": "2026-12-05T11:31:18+05:30",
       "vs_lowest": 14807
     },
     {
@@ -118,7 +118,7 @@
       "markup_pct": 7.8,
       "gst": 4192,
       "per_10g_999": 143790,
-      "price_checked_at": "2026-12-05T11:01:03+05:30",
+      "price_checked_at": "2026-12-05T11:31:18+05:30",
       "vs_lowest": 16770
     }
   ],
