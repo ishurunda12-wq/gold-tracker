@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:31:25+05:30",
+  "updated_at": "2026-12-05T11:01:03+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 129511.0
@@ -20,25 +20,8 @@
       "seller_gold_value": 127020,
       "seller_making": 0,
       "in_stock": true,
-      "price_checked_at": "2026-12-05T10:31:25+05:30",
+      "price_checked_at": "2026-12-05T11:01:03+05:30",
       "vs_lowest": 0
-    },
-    {
-      "seller": "PC Jeweller",
-      "product": "10g 24K Floral Rectangular Gold Coin",
-      "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
-      "weight_g": 10.0,
-      "purity": 995.0,
-      "final_price": 133812,
-      "gold_value": 128992,
-      "markup": 922,
-      "markup_pct": 0.7,
-      "gst": 3897,
-      "per_10g_999": 134350,
-      "seller_gold_value": 125400,
-      "seller_making": 4514,
-      "price_checked_at": "2026-12-05T10:31:25+05:30",
-      "vs_lowest": 7330
     },
     {
       "seller": "BlueStone",
@@ -52,7 +35,7 @@
       "markup_pct": 1.8,
       "gst": 3940,
       "per_10g_999": 135812,
-      "price_checked_at": "2026-12-05T10:31:25+05:30",
+      "price_checked_at": "2026-12-05T11:01:03+05:30",
       "vs_lowest": 8792
     },
     {
@@ -68,7 +51,7 @@
       "gst": 3967,
       "per_10g_999": 136203,
       "in_stock": true,
-      "price_checked_at": "2026-12-05T10:31:25+05:30",
+      "price_checked_at": "2026-12-05T11:01:03+05:30",
       "vs_lowest": 9183
     },
     {
@@ -86,8 +69,25 @@
       "seller_gold_value": 126960,
       "seller_making": 6348,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-05T10:31:25+05:30",
+      "price_checked_at": "2026-12-05T11:01:03+05:30",
       "vs_lowest": 10840
+    },
+    {
+      "seller": "PC Jeweller",
+      "product": "10g 24K Floral Rectangular Gold Coin",
+      "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
+      "weight_g": 10.0,
+      "purity": 995.0,
+      "final_price": 138614,
+      "gold_value": 128992,
+      "markup": 5584,
+      "markup_pct": 4.3,
+      "gst": 4037,
+      "per_10g_999": 139171,
+      "seller_gold_value": 129900,
+      "seller_making": 4676,
+      "price_checked_at": "2026-12-05T11:01:03+05:30",
+      "vs_lowest": 12151
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -103,7 +103,7 @@
       "per_10g_999": 141827,
       "seller_gold_value": 132400,
       "seller_making": 5297,
-      "price_checked_at": "2026-12-05T10:31:25+05:30",
+      "price_checked_at": "2026-12-05T11:01:03+05:30",
       "vs_lowest": 14807
     },
     {
@@ -118,7 +118,7 @@
       "markup_pct": 7.8,
       "gst": 4192,
       "per_10g_999": 143790,
-      "price_checked_at": "2026-12-05T10:31:25+05:30",
+      "price_checked_at": "2026-12-05T11:01:03+05:30",
       "vs_lowest": 16770
     }
   ],
