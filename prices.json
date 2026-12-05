@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:01:06+05:30",
+  "updated_at": "2026-12-05T23:31:23+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 129511.0
@@ -11,16 +11,16 @@
       "url": "https://www.malabargoldanddiamonds.com/in/pan-india/en/product/malabar-gold-24k-999-purity-10g-laxmi-coin-mglx999p10g.html?sku=CO-521137&barcode=100036972824",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 127020,
+      "final_price": 137145,
       "gold_value": 129511,
-      "markup": -6191,
-      "markup_pct": -4.8,
-      "gst": 3700,
-      "per_10g_999": 127020,
-      "seller_gold_value": 127020,
-      "seller_making": 0,
+      "markup": 3639,
+      "markup_pct": 2.8,
+      "gst": 3995,
+      "per_10g_999": 137145,
+      "seller_gold_value": 131870,
+      "seller_making": 5275,
       "in_stock": true,
-      "price_checked_at": "2026-12-05T23:01:06+05:30",
+      "price_checked_at": "2026-12-05T23:31:23+05:30",
       "vs_lowest": 0
     },
     {
@@ -37,8 +37,8 @@
       "per_10g_999": 139171,
       "seller_gold_value": 129900,
       "seller_making": 4676,
-      "price_checked_at": "2026-12-05T23:01:06+05:30",
-      "vs_lowest": 12151
+      "price_checked_at": "2026-12-05T23:31:23+05:30",
+      "vs_lowest": 2026
     },
     {
       "seller": "BlueStone",
@@ -52,8 +52,8 @@
       "markup_pct": 5.5,
       "gst": 4081,
       "per_10g_999": 140674,
-      "price_checked_at": "2026-12-05T23:01:06+05:30",
-      "vs_lowest": 13654
+      "price_checked_at": "2026-12-05T23:31:23+05:30",
+      "vs_lowest": 3529
     },
     {
       "seller": "Joyalukkas",
@@ -68,8 +68,8 @@
       "gst": 4118,
       "per_10g_999": 141398,
       "in_stock": true,
-      "price_checked_at": "2026-12-05T23:01:06+05:30",
-      "vs_lowest": 14378
+      "price_checked_at": "2026-12-05T23:31:23+05:30",
+      "vs_lowest": 4253
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -85,8 +85,8 @@
       "per_10g_999": 141827,
       "seller_gold_value": 132400,
       "seller_making": 5297,
-      "price_checked_at": "2026-12-05T23:01:06+05:30",
-      "vs_lowest": 14807
+      "price_checked_at": "2026-12-05T23:31:23+05:30",
+      "vs_lowest": 4682
     },
     {
       "seller": "Senco Gold",
@@ -103,8 +103,8 @@
       "seller_gold_value": 131620,
       "seller_making": 6581,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-05T23:01:06+05:30",
-      "vs_lowest": 15900
+      "price_checked_at": "2026-12-05T23:31:23+05:30",
+      "vs_lowest": 5775
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -118,8 +118,8 @@
       "markup_pct": 7.8,
       "gst": 4192,
       "per_10g_999": 143790,
-      "price_checked_at": "2026-12-05T23:01:06+05:30",
-      "vs_lowest": 16770
+      "price_checked_at": "2026-12-05T23:31:23+05:30",
+      "vs_lowest": 6645
     }
   ],
   "link_only": [
