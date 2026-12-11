@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T10:31:31+05:30",
+  "updated_at": "2026-12-11T11:01:06+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 125401.0
+    "price_per_10g": 125307.0
   },
   "sellers": [
     {
@@ -11,15 +11,15 @@
       "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 138080,
-      "gold_value": 124899,
-      "markup": 9160,
-      "markup_pct": 7.3,
-      "gst": 4022,
-      "per_10g_999": 138635,
-      "seller_gold_value": 129400,
-      "seller_making": 4658,
-      "price_checked_at": "2026-12-11T10:31:31+05:30",
+      "final_price": 133385,
+      "gold_value": 124805,
+      "markup": 4695,
+      "markup_pct": 3.8,
+      "gst": 3885,
+      "per_10g_999": 133921,
+      "seller_gold_value": 125000,
+      "seller_making": 4500,
+      "price_checked_at": "2026-12-11T11:01:06+05:30",
       "vs_lowest": 0
     },
     {
@@ -28,14 +28,29 @@
       "url": "https://www.bluestone.com/gold+coins/10-gram-24-kt-gold-coin~5923.html",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 138497,
-      "gold_value": 124899,
-      "markup": 9564,
-      "markup_pct": 7.7,
-      "gst": 4034,
-      "per_10g_999": 139054,
-      "price_checked_at": "2026-12-11T10:31:31+05:30",
-      "vs_lowest": 419
+      "final_price": 134730,
+      "gold_value": 124805,
+      "markup": 6001,
+      "markup_pct": 4.8,
+      "gst": 3924,
+      "per_10g_999": 135272,
+      "price_checked_at": "2026-12-11T11:01:06+05:30",
+      "vs_lowest": 1351
+    },
+    {
+      "seller": "MMTC-PAMP (via Flipkart)",
+      "product": "10g 24K Lakshmi Gold Bar",
+      "url": "https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
+      "weight_g": 10.0,
+      "purity": 999.9,
+      "final_price": 139060,
+      "gold_value": 125420,
+      "markup": 9590,
+      "markup_pct": 7.6,
+      "gst": 4050,
+      "per_10g_999": 138935,
+      "price_checked_at": "2026-12-11T11:01:06+05:30",
+      "vs_lowest": 5014
     },
     {
       "seller": "Malabar Gold & Diamonds",
@@ -44,16 +59,16 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 140381,
-      "gold_value": 125401,
-      "markup": 10891,
-      "markup_pct": 8.7,
+      "gold_value": 125307,
+      "markup": 10985,
+      "markup_pct": 8.8,
       "gst": 4089,
       "per_10g_999": 140381,
       "seller_gold_value": 131050,
       "seller_making": 5242,
       "in_stock": true,
-      "price_checked_at": "2026-12-11T10:31:31+05:30",
-      "vs_lowest": 1746
+      "price_checked_at": "2026-12-11T11:01:06+05:30",
+      "vs_lowest": 6460
     },
     {
       "seller": "Joyalukkas",
@@ -62,14 +77,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 140520,
-      "gold_value": 125401,
-      "markup": 11026,
-      "markup_pct": 8.8,
+      "gold_value": 125307,
+      "markup": 11120,
+      "markup_pct": 8.9,
       "gst": 4093,
       "per_10g_999": 140520,
       "in_stock": true,
-      "price_checked_at": "2026-12-11T10:31:31+05:30",
-      "vs_lowest": 1885
+      "price_checked_at": "2026-12-11T11:01:06+05:30",
+      "vs_lowest": 6599
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -78,15 +93,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 140767,
-      "gold_value": 125401,
-      "markup": 11266,
-      "markup_pct": 9.0,
+      "gold_value": 125307,
+      "markup": 11360,
+      "markup_pct": 9.1,
       "gst": 4100,
       "per_10g_999": 140767,
       "seller_gold_value": 131410,
       "seller_making": 5257,
-      "price_checked_at": "2026-12-11T10:31:31+05:30",
-      "vs_lowest": 2132
+      "price_checked_at": "2026-12-11T11:01:06+05:30",
+      "vs_lowest": 6846
     },
     {
       "seller": "Senco Gold",
@@ -95,31 +110,16 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 140812,
-      "gold_value": 124899,
-      "markup": 11812,
+      "gold_value": 124805,
+      "markup": 11905,
       "markup_pct": 9.5,
       "gst": 4101,
       "per_10g_999": 141378,
       "seller_gold_value": 130200,
       "seller_making": 6510,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-11T10:31:31+05:30",
-      "vs_lowest": 2743
-    },
-    {
-      "seller": "MMTC-PAMP (via Flipkart)",
-      "product": "10g 24K Lakshmi Gold Bar",
-      "url": "https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
-      "weight_g": 10.0,
-      "purity": 999.9,
-      "final_price": 143510,
-      "gold_value": 125514,
-      "markup": 13816,
-      "markup_pct": 11.0,
-      "gst": 4180,
-      "per_10g_999": 143381,
-      "price_checked_at": "2026-12-11T10:31:31+05:30",
-      "vs_lowest": 4746
+      "price_checked_at": "2026-12-11T11:01:06+05:30",
+      "vs_lowest": 7457
     }
   ],
   "link_only": [
