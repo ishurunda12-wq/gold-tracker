@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T16:31:28+05:30",
+  "updated_at": "2026-12-11T17:01:12+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 127337.0
+    "price_per_10g": 127472.0
   },
   "sellers": [
     {
@@ -12,12 +12,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134730,
-      "gold_value": 126827,
-      "markup": 3979,
-      "markup_pct": 3.1,
+      "gold_value": 126962,
+      "markup": 3844,
+      "markup_pct": 3.0,
       "gst": 3924,
       "per_10g_999": 135272,
-      "price_checked_at": "2026-12-11T16:31:28+05:30",
+      "price_checked_at": "2026-12-11T17:01:12+05:30",
       "vs_lowest": 0
     },
     {
@@ -27,14 +27,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135199,
-      "gold_value": 126827,
-      "markup": 4434,
-      "markup_pct": 3.5,
+      "gold_value": 126962,
+      "markup": 4300,
+      "markup_pct": 3.4,
       "gst": 3938,
       "per_10g_999": 135743,
       "seller_gold_value": 126700,
       "seller_making": 4561,
-      "price_checked_at": "2026-12-11T16:31:28+05:30",
+      "price_checked_at": "2026-12-11T17:01:12+05:30",
       "vs_lowest": 471
     },
     {
@@ -44,13 +44,13 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137660,
-      "gold_value": 127337,
-      "markup": 6313,
-      "markup_pct": 5.0,
+      "gold_value": 127472,
+      "markup": 6178,
+      "markup_pct": 4.8,
       "gst": 4010,
       "per_10g_999": 137660,
       "in_stock": true,
-      "price_checked_at": "2026-12-11T16:31:28+05:30",
+      "price_checked_at": "2026-12-11T17:01:12+05:30",
       "vs_lowest": 2388
     },
     {
@@ -59,17 +59,17 @@
       "url": "https://sencogoldanddiamonds.com/jewellery/10g-laxmi-24k-(995)-yellow-gold-precious-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 138119,
-      "gold_value": 126827,
-      "markup": 7269,
-      "markup_pct": 5.7,
-      "gst": 4023,
-      "per_10g_999": 138674,
-      "seller_gold_value": 127710,
-      "seller_making": 6386,
+      "final_price": 139795,
+      "gold_value": 126962,
+      "markup": 8762,
+      "markup_pct": 6.9,
+      "gst": 4072,
+      "per_10g_999": 140357,
+      "seller_gold_value": 129260,
+      "seller_making": 6463,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-11T16:31:28+05:30",
-      "vs_lowest": 3402
+      "price_checked_at": "2026-12-11T17:01:12+05:30",
+      "vs_lowest": 5085
     },
     {
       "seller": "Malabar Gold & Diamonds",
@@ -78,15 +78,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 140381,
-      "gold_value": 127337,
-      "markup": 8955,
-      "markup_pct": 7.0,
+      "gold_value": 127472,
+      "markup": 8820,
+      "markup_pct": 6.9,
       "gst": 4089,
       "per_10g_999": 140381,
       "seller_gold_value": 131050,
       "seller_making": 5242,
       "in_stock": true,
-      "price_checked_at": "2026-12-11T16:31:28+05:30",
+      "price_checked_at": "2026-12-11T17:01:12+05:30",
       "vs_lowest": 5109
     },
     {
@@ -96,14 +96,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 140767,
-      "gold_value": 127337,
-      "markup": 9330,
-      "markup_pct": 7.3,
+      "gold_value": 127472,
+      "markup": 9195,
+      "markup_pct": 7.2,
       "gst": 4100,
       "per_10g_999": 140767,
       "seller_gold_value": 131410,
       "seller_making": 5257,
-      "price_checked_at": "2026-12-11T16:31:28+05:30",
+      "price_checked_at": "2026-12-11T17:01:12+05:30",
       "vs_lowest": 5495
     },
     {
@@ -113,12 +113,12 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 141540,
-      "gold_value": 127452,
-      "markup": 9966,
-      "markup_pct": 7.8,
+      "gold_value": 127587,
+      "markup": 9831,
+      "markup_pct": 7.7,
       "gst": 4123,
       "per_10g_999": 141413,
-      "price_checked_at": "2026-12-11T16:31:28+05:30",
+      "price_checked_at": "2026-12-11T17:01:12+05:30",
       "vs_lowest": 6141
     }
   ],
