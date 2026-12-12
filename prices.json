@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:01:06+05:30",
+  "updated_at": "2026-12-12T12:31:23+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 127295.0
@@ -19,7 +19,7 @@
       "per_10g_999": 136493,
       "seller_gold_value": 127400,
       "seller_making": 4586,
-      "price_checked_at": "2026-12-12T12:01:06+05:30",
+      "price_checked_at": "2026-12-12T12:31:23+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,7 +34,7 @@
       "markup_pct": 4.4,
       "gst": 3971,
       "per_10g_999": 136892,
-      "price_checked_at": "2026-12-12T12:01:06+05:30",
+      "price_checked_at": "2026-12-12T12:31:23+05:30",
       "vs_lowest": 399
     },
     {
@@ -52,7 +52,7 @@
       "seller_gold_value": 128380,
       "seller_making": 5135,
       "in_stock": true,
-      "price_checked_at": "2026-12-12T12:01:06+05:30",
+      "price_checked_at": "2026-12-12T12:31:23+05:30",
       "vs_lowest": 1028
     },
     {
@@ -68,7 +68,7 @@
       "gst": 4039,
       "per_10g_999": 138656,
       "in_stock": true,
-      "price_checked_at": "2026-12-12T12:01:06+05:30",
+      "price_checked_at": "2026-12-12T12:31:23+05:30",
       "vs_lowest": 2163
     },
     {
@@ -86,7 +86,7 @@
       "seller_gold_value": 129260,
       "seller_making": 6463,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-12T12:01:06+05:30",
+      "price_checked_at": "2026-12-12T12:31:23+05:30",
       "vs_lowest": 3864
     },
     {
@@ -103,24 +103,8 @@
       "per_10g_999": 140767,
       "seller_gold_value": 131410,
       "seller_making": 5257,
-      "price_checked_at": "2026-12-12T12:01:06+05:30",
+      "price_checked_at": "2026-12-12T12:31:23+05:30",
       "vs_lowest": 4274
-    },
-    {
-      "seller": "MMTC-PAMP (via Flipkart)",
-      "product": "10g 24K Lakshmi Gold Bar",
-      "url": "https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
-      "weight_g": 10.0,
-      "purity": 999.9,
-      "final_price": 141540,
-      "gold_value": 127410,
-      "markup": 10008,
-      "markup_pct": 7.9,
-      "gst": 4123,
-      "per_10g_999": 141413,
-      "price_checked_at": "2026-12-12T09:31:22+05:30",
-      "stale": true,
-      "vs_lowest": 4920
     }
   ],
   "link_only": [
@@ -140,9 +124,11 @@
     {
       "seller": "MMTC-PAMP (via Flipkart)",
       "error": "no price found on the page",
-      "using_last_good_price": true
+      "using_last_good_price": false
     }
   ],
   "skipped": [],
-  "alerts": []
+  "alerts": [
+    "MMTC-PAMP (via Flipkart)"
+  ]
 }
