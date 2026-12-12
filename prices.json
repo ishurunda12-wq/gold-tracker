@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:31:20+05:30",
+  "updated_at": "2026-12-12T11:01:07+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 127295.0
@@ -11,15 +11,15 @@
       "url": "https://www.pcjeweller.com/products/gcf400010_pc-jeweller-10-gram-24k-(995)-yellow-gold-floral-pattern-rectangular-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 135199,
+      "final_price": 135946,
       "gold_value": 126785,
-      "markup": 4476,
-      "markup_pct": 3.5,
-      "gst": 3938,
-      "per_10g_999": 135743,
-      "seller_gold_value": 126700,
-      "seller_making": 4561,
-      "price_checked_at": "2026-12-12T10:31:20+05:30",
+      "markup": 5201,
+      "markup_pct": 4.1,
+      "gst": 3960,
+      "per_10g_999": 136493,
+      "seller_gold_value": 127400,
+      "seller_making": 4586,
+      "price_checked_at": "2026-12-12T11:01:07+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,8 +34,8 @@
       "markup_pct": 4.4,
       "gst": 3971,
       "per_10g_999": 136892,
-      "price_checked_at": "2026-12-12T10:31:20+05:30",
-      "vs_lowest": 1149
+      "price_checked_at": "2026-12-12T11:01:07+05:30",
+      "vs_lowest": 399
     },
     {
       "seller": "Malabar Gold & Diamonds",
@@ -52,8 +52,8 @@
       "seller_gold_value": 128380,
       "seller_making": 5135,
       "in_stock": true,
-      "price_checked_at": "2026-12-12T10:31:20+05:30",
-      "vs_lowest": 1778
+      "price_checked_at": "2026-12-12T11:01:07+05:30",
+      "vs_lowest": 1028
     },
     {
       "seller": "Joyalukkas",
@@ -68,8 +68,8 @@
       "gst": 4010,
       "per_10g_999": 137660,
       "in_stock": true,
-      "price_checked_at": "2026-12-12T10:31:20+05:30",
-      "vs_lowest": 1917
+      "price_checked_at": "2026-12-12T11:01:07+05:30",
+      "vs_lowest": 1167
     },
     {
       "seller": "Senco Gold",
@@ -86,8 +86,8 @@
       "seller_gold_value": 129260,
       "seller_making": 6463,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-12T10:31:20+05:30",
-      "vs_lowest": 4614
+      "price_checked_at": "2026-12-12T11:01:07+05:30",
+      "vs_lowest": 3864
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -103,8 +103,8 @@
       "per_10g_999": 140767,
       "seller_gold_value": 131410,
       "seller_making": 5257,
-      "price_checked_at": "2026-12-12T10:31:20+05:30",
-      "vs_lowest": 5024
+      "price_checked_at": "2026-12-12T11:01:07+05:30",
+      "vs_lowest": 4274
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -120,7 +120,7 @@
       "per_10g_999": 141413,
       "price_checked_at": "2026-12-12T09:31:22+05:30",
       "stale": true,
-      "vs_lowest": 5670
+      "vs_lowest": 4920
     }
   ],
   "link_only": [
