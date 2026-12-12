@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:31:29+05:30",
+  "updated_at": "2026-12-13T03:01:13+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 127295.0
@@ -19,7 +19,7 @@
       "per_10g_999": 136493,
       "seller_gold_value": 127400,
       "seller_making": 4586,
-      "price_checked_at": "2026-12-13T02:31:29+05:30",
+      "price_checked_at": "2026-12-13T03:01:13+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,7 +34,7 @@
       "markup_pct": 4.4,
       "gst": 3971,
       "per_10g_999": 136892,
-      "price_checked_at": "2026-12-13T02:31:29+05:30",
+      "price_checked_at": "2026-12-13T03:01:13+05:30",
       "vs_lowest": 399
     },
     {
@@ -43,17 +43,17 @@
       "url": "https://www.malabargoldanddiamonds.com/in/pan-india/en/product/malabar-gold-24k-999-purity-10g-laxmi-coin-mglx999p10g.html?sku=CO-521137&barcode=100036972824",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 137521,
+      "final_price": 138517,
       "gold_value": 127295,
-      "markup": 6220,
-      "markup_pct": 4.9,
-      "gst": 4005,
-      "per_10g_999": 137521,
-      "seller_gold_value": 128380,
-      "seller_making": 5135,
+      "markup": 7187,
+      "markup_pct": 5.6,
+      "gst": 4034,
+      "per_10g_999": 138517,
+      "seller_gold_value": 129310,
+      "seller_making": 5172,
       "in_stock": true,
-      "price_checked_at": "2026-12-13T02:31:29+05:30",
-      "vs_lowest": 1028
+      "price_checked_at": "2026-12-13T03:01:13+05:30",
+      "vs_lowest": 2024
     },
     {
       "seller": "Joyalukkas",
@@ -68,7 +68,7 @@
       "gst": 4039,
       "per_10g_999": 138656,
       "in_stock": true,
-      "price_checked_at": "2026-12-13T02:31:29+05:30",
+      "price_checked_at": "2026-12-13T03:01:13+05:30",
       "vs_lowest": 2163
     },
     {
@@ -86,7 +86,7 @@
       "seller_gold_value": 129260,
       "seller_making": 6463,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-13T02:31:29+05:30",
+      "price_checked_at": "2026-12-13T03:01:13+05:30",
       "vs_lowest": 3864
     },
     {
@@ -103,7 +103,7 @@
       "per_10g_999": 140767,
       "seller_gold_value": 131410,
       "seller_making": 5257,
-      "price_checked_at": "2026-12-13T02:31:29+05:30",
+      "price_checked_at": "2026-12-13T03:01:13+05:30",
       "vs_lowest": 4274
     }
   ],
