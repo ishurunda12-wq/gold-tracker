@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T22:01:13+05:30",
+  "updated_at": "2026-12-14T22:31:26+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 125559.0
+    "price_per_10g": 125440.0
   },
   "sellers": [
     {
@@ -12,14 +12,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134986,
-      "gold_value": 125056,
-      "markup": 5998,
-      "markup_pct": 4.8,
+      "gold_value": 124938,
+      "markup": 6116,
+      "markup_pct": 4.9,
       "gst": 3932,
       "per_10g_999": 135528,
       "seller_gold_value": 126500,
       "seller_making": 4554,
-      "price_checked_at": "2026-12-14T22:01:13+05:30",
+      "price_checked_at": "2026-12-14T22:31:26+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,12 +29,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 136344,
-      "gold_value": 125056,
-      "markup": 7317,
-      "markup_pct": 5.9,
+      "gold_value": 124938,
+      "markup": 7435,
+      "markup_pct": 6.0,
       "gst": 3971,
       "per_10g_999": 136892,
-      "price_checked_at": "2026-12-14T22:01:13+05:30",
+      "price_checked_at": "2026-12-14T22:31:26+05:30",
       "vs_lowest": 1364
     },
     {
@@ -44,15 +44,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137467,
-      "gold_value": 125559,
-      "markup": 7904,
-      "markup_pct": 6.3,
+      "gold_value": 125440,
+      "markup": 8023,
+      "markup_pct": 6.4,
       "gst": 4004,
       "per_10g_999": 137467,
       "seller_gold_value": 128330,
       "seller_making": 5133,
       "in_stock": true,
-      "price_checked_at": "2026-12-14T22:01:13+05:30",
+      "price_checked_at": "2026-12-14T22:31:26+05:30",
       "vs_lowest": 1939
     },
     {
@@ -61,15 +61,15 @@
       "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 137596,
-      "gold_value": 125559,
-      "markup": 8029,
-      "markup_pct": 6.4,
-      "gst": 4008,
-      "per_10g_999": 137596,
+      "final_price": 138656,
+      "gold_value": 125440,
+      "markup": 9177,
+      "markup_pct": 7.3,
+      "gst": 4039,
+      "per_10g_999": 138656,
       "in_stock": true,
-      "price_checked_at": "2026-12-14T22:01:13+05:30",
-      "vs_lowest": 2068
+      "price_checked_at": "2026-12-14T22:31:26+05:30",
+      "vs_lowest": 3128
     },
     {
       "seller": "Senco Gold",
@@ -78,15 +78,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 138465,
-      "gold_value": 125056,
-      "markup": 9376,
-      "markup_pct": 7.5,
+      "gold_value": 124938,
+      "markup": 9494,
+      "markup_pct": 7.6,
       "gst": 4033,
       "per_10g_999": 139022,
       "seller_gold_value": 128030,
       "seller_making": 6402,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-14T22:01:13+05:30",
+      "price_checked_at": "2026-12-14T22:31:26+05:30",
       "vs_lowest": 3494
     },
     {
@@ -96,14 +96,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 140767,
-      "gold_value": 125559,
-      "markup": 11108,
-      "markup_pct": 8.8,
+      "gold_value": 125440,
+      "markup": 11227,
+      "markup_pct": 9.0,
       "gst": 4100,
       "per_10g_999": 140767,
       "seller_gold_value": 131410,
       "seller_making": 5257,
-      "price_checked_at": "2026-12-14T22:01:13+05:30",
+      "price_checked_at": "2026-12-14T22:31:26+05:30",
       "vs_lowest": 5239
     }
   ],
