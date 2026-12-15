@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T08:31:27+05:30",
+  "updated_at": "2026-12-15T09:01:11+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 125298.0
+    "price_per_10g": 125950.0
   },
   "sellers": [
     {
@@ -12,14 +12,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134986,
-      "gold_value": 124796,
-      "markup": 6258,
-      "markup_pct": 5.0,
+      "gold_value": 125446,
+      "markup": 5608,
+      "markup_pct": 4.5,
       "gst": 3932,
       "per_10g_999": 135528,
       "seller_gold_value": 126500,
       "seller_making": 4554,
-      "price_checked_at": "2026-12-15T08:31:27+05:30",
+      "price_checked_at": "2026-12-15T09:01:11+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,12 +29,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 136344,
-      "gold_value": 124796,
-      "markup": 7577,
-      "markup_pct": 6.1,
+      "gold_value": 125446,
+      "markup": 6927,
+      "markup_pct": 5.5,
       "gst": 3971,
       "per_10g_999": 136892,
-      "price_checked_at": "2026-12-15T08:31:27+05:30",
+      "price_checked_at": "2026-12-15T09:01:11+05:30",
       "vs_lowest": 1364
     },
     {
@@ -44,15 +44,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137467,
-      "gold_value": 125298,
-      "markup": 8165,
-      "markup_pct": 6.5,
+      "gold_value": 125950,
+      "markup": 7513,
+      "markup_pct": 6.0,
       "gst": 4004,
       "per_10g_999": 137467,
       "seller_gold_value": 128330,
       "seller_making": 5133,
       "in_stock": true,
-      "price_checked_at": "2026-12-15T08:31:27+05:30",
+      "price_checked_at": "2026-12-15T09:01:11+05:30",
       "vs_lowest": 1939
     },
     {
@@ -62,13 +62,13 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137596,
-      "gold_value": 125298,
-      "markup": 8290,
-      "markup_pct": 6.6,
+      "gold_value": 125950,
+      "markup": 7638,
+      "markup_pct": 6.1,
       "gst": 4008,
       "per_10g_999": 137596,
       "in_stock": true,
-      "price_checked_at": "2026-12-15T08:31:27+05:30",
+      "price_checked_at": "2026-12-15T09:01:11+05:30",
       "vs_lowest": 2068
     },
     {
@@ -78,15 +78,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 138465,
-      "gold_value": 124796,
-      "markup": 9636,
-      "markup_pct": 7.7,
+      "gold_value": 125446,
+      "markup": 8986,
+      "markup_pct": 7.2,
       "gst": 4033,
       "per_10g_999": 139022,
       "seller_gold_value": 128030,
       "seller_making": 6402,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-15T08:31:27+05:30",
+      "price_checked_at": "2026-12-15T09:01:11+05:30",
       "vs_lowest": 3494
     },
     {
@@ -96,14 +96,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 140767,
-      "gold_value": 125298,
-      "markup": 11369,
-      "markup_pct": 9.1,
+      "gold_value": 125950,
+      "markup": 10717,
+      "markup_pct": 8.5,
       "gst": 4100,
       "per_10g_999": 140767,
       "seller_gold_value": 131410,
       "seller_making": 5257,
-      "price_checked_at": "2026-12-15T08:31:27+05:30",
+      "price_checked_at": "2026-12-15T09:01:11+05:30",
       "vs_lowest": 5239
     }
   ],
@@ -123,7 +123,7 @@
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
-      "error": "429 Client Error: Too Many Requests for url: https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
+      "error": "no price found on the page",
       "using_last_good_price": false
     }
   ],
