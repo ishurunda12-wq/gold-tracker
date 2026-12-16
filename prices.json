@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T11:31:03+05:30",
+  "updated_at": "2026-12-16T12:00:51+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 125546.0
+    "price_per_10g": 125472.0
   },
   "sellers": [
     {
@@ -12,14 +12,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134025,
-      "gold_value": 125043,
-      "markup": 5078,
+      "gold_value": 124970,
+      "markup": 5152,
       "markup_pct": 4.1,
       "gst": 3904,
       "per_10g_999": 134564,
       "seller_gold_value": 125600,
       "seller_making": 4522,
-      "price_checked_at": "2026-12-16T11:31:03+05:30",
+      "price_checked_at": "2026-12-16T12:00:51+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,12 +29,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135537,
-      "gold_value": 125043,
-      "markup": 6546,
-      "markup_pct": 5.2,
+      "gold_value": 124970,
+      "markup": 6620,
+      "markup_pct": 5.3,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-12-16T11:31:03+05:30",
+      "price_checked_at": "2026-12-16T12:00:51+05:30",
       "vs_lowest": 1518
     },
     {
@@ -43,17 +43,17 @@
       "url": "https://www.malabargoldanddiamonds.com/in/pan-india/en/product/malabar-gold-24k-999-purity-10g-laxmi-coin-mglx999p10g.html?sku=CO-521137&barcode=100036972824",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 136878,
-      "gold_value": 125546,
-      "markup": 7345,
-      "markup_pct": 5.9,
-      "gst": 3987,
-      "per_10g_999": 136878,
-      "seller_gold_value": 127780,
-      "seller_making": 5111,
+      "final_price": 136707,
+      "gold_value": 125472,
+      "markup": 7253,
+      "markup_pct": 5.8,
+      "gst": 3982,
+      "per_10g_999": 136707,
+      "seller_gold_value": 127620,
+      "seller_making": 5105,
       "in_stock": true,
-      "price_checked_at": "2026-12-16T11:31:03+05:30",
-      "vs_lowest": 2314
+      "price_checked_at": "2026-12-16T12:00:51+05:30",
+      "vs_lowest": 2143
     },
     {
       "seller": "Joyalukkas",
@@ -61,15 +61,15 @@
       "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 137017,
-      "gold_value": 125546,
-      "markup": 7480,
-      "markup_pct": 6.0,
-      "gst": 3991,
-      "per_10g_999": 137017,
+      "final_price": 136846,
+      "gold_value": 125472,
+      "markup": 7388,
+      "markup_pct": 5.9,
+      "gst": 3986,
+      "per_10g_999": 136846,
       "in_stock": true,
-      "price_checked_at": "2026-12-16T11:31:03+05:30",
-      "vs_lowest": 2453
+      "price_checked_at": "2026-12-16T12:00:51+05:30",
+      "vs_lowest": 2282
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -78,14 +78,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137265,
-      "gold_value": 125546,
-      "markup": 7721,
-      "markup_pct": 6.1,
+      "gold_value": 125472,
+      "markup": 7795,
+      "markup_pct": 6.2,
       "gst": 3998,
       "per_10g_999": 137265,
       "seller_gold_value": 128140,
       "seller_making": 5127,
-      "price_checked_at": "2026-12-16T11:31:03+05:30",
+      "price_checked_at": "2026-12-16T12:00:51+05:30",
       "vs_lowest": 2701
     },
     {
@@ -95,15 +95,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 138324,
-      "gold_value": 125043,
-      "markup": 9252,
-      "markup_pct": 7.4,
+      "gold_value": 124970,
+      "markup": 9326,
+      "markup_pct": 7.5,
       "gst": 4029,
       "per_10g_999": 138880,
       "seller_gold_value": 127900,
       "seller_making": 6395,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-16T11:31:03+05:30",
+      "price_checked_at": "2026-12-16T12:00:51+05:30",
       "vs_lowest": 4316
     }
   ],
