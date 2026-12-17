@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:31:02+05:30",
+  "updated_at": "2026-12-18T02:00:54+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 126630.0
@@ -19,7 +19,7 @@
       "per_10g_999": 134671,
       "seller_gold_value": 125700,
       "seller_making": 4525,
-      "price_checked_at": "2026-12-18T01:31:02+05:30",
+      "price_checked_at": "2026-12-18T02:00:54+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,7 +34,7 @@
       "markup_pct": 4.3,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-12-18T01:31:02+05:30",
+      "price_checked_at": "2026-12-18T02:00:54+05:30",
       "vs_lowest": 1411
     },
     {
@@ -52,7 +52,7 @@
       "seller_gold_value": 127510,
       "seller_making": 5100,
       "in_stock": true,
-      "price_checked_at": "2026-12-18T01:31:02+05:30",
+      "price_checked_at": "2026-12-18T02:00:54+05:30",
       "vs_lowest": 1918
     },
     {
@@ -68,7 +68,7 @@
       "gst": 3982,
       "per_10g_999": 136728,
       "in_stock": true,
-      "price_checked_at": "2026-12-18T01:31:02+05:30",
+      "price_checked_at": "2026-12-18T02:00:54+05:30",
       "vs_lowest": 2057
     },
     {
@@ -85,7 +85,7 @@
       "per_10g_999": 137146,
       "seller_gold_value": 128030,
       "seller_making": 5122,
-      "price_checked_at": "2026-12-18T01:31:02+05:30",
+      "price_checked_at": "2026-12-18T02:00:54+05:30",
       "vs_lowest": 2475
     },
     {
@@ -104,6 +104,7 @@
       "seller_making": 6374,
       "making_label": "making_charge_value",
       "price_checked_at": "2026-12-18T01:31:02+05:30",
+      "stale": true,
       "vs_lowest": 3743
     },
     {
@@ -118,8 +119,7 @@
       "markup_pct": 7.1,
       "gst": 4074,
       "per_10g_999": 139734,
-      "price_checked_at": "2026-12-18T01:00:47+05:30",
-      "stale": true,
+      "price_checked_at": "2026-12-18T02:00:54+05:30",
       "vs_lowest": 5063
     }
   ],
@@ -138,8 +138,8 @@
       "using_last_good_price": false
     },
     {
-      "seller": "MMTC-PAMP (via Flipkart)",
-      "error": "429 Client Error: Too Many Requests for url: https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
+      "seller": "Senco Gold",
+      "error": "404 Client Error: Not Found for url: https://sencogoldanddiamonds.com/jewellery/10g-laxmi-24k-(995)-yellow-gold-precious-coin",
       "using_last_good_price": true
     }
   ],
