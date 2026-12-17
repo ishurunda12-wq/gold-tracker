@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T12:00:50+05:30",
+  "updated_at": "2026-12-17T12:30:59+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 125621.0
+    "price_per_10g": 125617.0
   },
   "sellers": [
     {
@@ -12,14 +12,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134132,
-      "gold_value": 125118,
-      "markup": 5107,
+      "gold_value": 125114,
+      "markup": 5111,
       "markup_pct": 4.1,
       "gst": 3907,
       "per_10g_999": 134671,
       "seller_gold_value": 125700,
       "seller_making": 4525,
-      "price_checked_at": "2026-12-17T12:00:50+05:30",
+      "price_checked_at": "2026-12-17T12:30:59+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,12 +29,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135537,
-      "gold_value": 125118,
-      "markup": 6471,
+      "gold_value": 125114,
+      "markup": 6475,
       "markup_pct": 5.2,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-12-17T12:00:50+05:30",
+      "price_checked_at": "2026-12-17T12:30:59+05:30",
       "vs_lowest": 1411
     },
     {
@@ -44,15 +44,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 136707,
-      "gold_value": 125621,
-      "markup": 7104,
+      "gold_value": 125617,
+      "markup": 7108,
       "markup_pct": 5.7,
       "gst": 3982,
       "per_10g_999": 136707,
       "seller_gold_value": 127620,
       "seller_making": 5105,
       "in_stock": true,
-      "price_checked_at": "2026-12-17T12:00:50+05:30",
+      "price_checked_at": "2026-12-17T12:30:59+05:30",
       "vs_lowest": 2036
     },
     {
@@ -62,13 +62,13 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 136728,
-      "gold_value": 125621,
-      "markup": 7125,
+      "gold_value": 125617,
+      "markup": 7129,
       "markup_pct": 5.7,
       "gst": 3982,
       "per_10g_999": 136728,
       "in_stock": true,
-      "price_checked_at": "2026-12-17T12:00:50+05:30",
+      "price_checked_at": "2026-12-17T12:30:59+05:30",
       "vs_lowest": 2057
     },
     {
@@ -77,16 +77,16 @@
       "url": "https://www.candere.com/10-gram-24k-swastik-gold-coin.html",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 137265,
-      "gold_value": 125621,
-      "markup": 7646,
-      "markup_pct": 6.1,
-      "gst": 3998,
-      "per_10g_999": 137265,
-      "seller_gold_value": 128140,
-      "seller_making": 5127,
-      "price_checked_at": "2026-12-17T12:00:50+05:30",
-      "vs_lowest": 2594
+      "final_price": 137146,
+      "gold_value": 125617,
+      "markup": 7534,
+      "markup_pct": 6.0,
+      "gst": 3995,
+      "per_10g_999": 137146,
+      "seller_gold_value": 128030,
+      "seller_making": 5122,
+      "price_checked_at": "2026-12-17T12:30:59+05:30",
+      "vs_lowest": 2475
     },
     {
       "seller": "Senco Gold",
@@ -95,15 +95,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 137557,
-      "gold_value": 125118,
-      "markup": 8432,
+      "gold_value": 125114,
+      "markup": 8436,
       "markup_pct": 6.7,
       "gst": 4007,
       "per_10g_999": 138110,
       "seller_gold_value": 127190,
       "seller_making": 6360,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-17T12:00:50+05:30",
+      "price_checked_at": "2026-12-17T12:30:59+05:30",
       "vs_lowest": 3439
     },
     {
@@ -113,12 +113,12 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 139860,
-      "gold_value": 125734,
-      "markup": 10052,
+      "gold_value": 125730,
+      "markup": 10056,
       "markup_pct": 8.0,
       "gst": 4074,
       "per_10g_999": 139734,
-      "price_checked_at": "2026-12-17T12:00:50+05:30",
+      "price_checked_at": "2026-12-17T12:30:59+05:30",
       "vs_lowest": 5063
     }
   ],
