@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T11:00:52+05:30",
+  "updated_at": "2026-12-17T11:31:04+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 125628.0
+    "price_per_10g": 125533.0
   },
   "sellers": [
     {
@@ -12,14 +12,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 134132,
-      "gold_value": 125125,
-      "markup": 5100,
-      "markup_pct": 4.1,
+      "gold_value": 125030,
+      "markup": 5195,
+      "markup_pct": 4.2,
       "gst": 3907,
       "per_10g_999": 134671,
       "seller_gold_value": 125700,
       "seller_making": 4525,
-      "price_checked_at": "2026-12-17T11:00:52+05:30",
+      "price_checked_at": "2026-12-17T11:31:04+05:30",
       "vs_lowest": 0
     },
     {
@@ -29,12 +29,12 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135537,
-      "gold_value": 125125,
-      "markup": 6464,
+      "gold_value": 125030,
+      "markup": 6559,
       "markup_pct": 5.2,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-12-17T11:00:52+05:30",
+      "price_checked_at": "2026-12-17T11:31:04+05:30",
       "vs_lowest": 1411
     },
     {
@@ -44,15 +44,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 136707,
-      "gold_value": 125628,
-      "markup": 7097,
-      "markup_pct": 5.6,
+      "gold_value": 125533,
+      "markup": 7192,
+      "markup_pct": 5.7,
       "gst": 3982,
       "per_10g_999": 136707,
       "seller_gold_value": 127620,
       "seller_making": 5105,
       "in_stock": true,
-      "price_checked_at": "2026-12-17T11:00:52+05:30",
+      "price_checked_at": "2026-12-17T11:31:04+05:30",
       "vs_lowest": 2036
     },
     {
@@ -62,13 +62,13 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 136728,
-      "gold_value": 125628,
-      "markup": 7118,
+      "gold_value": 125533,
+      "markup": 7213,
       "markup_pct": 5.7,
       "gst": 3982,
       "per_10g_999": 136728,
       "in_stock": true,
-      "price_checked_at": "2026-12-17T11:00:52+05:30",
+      "price_checked_at": "2026-12-17T11:31:04+05:30",
       "vs_lowest": 2057
     },
     {
@@ -78,14 +78,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 137265,
-      "gold_value": 125628,
-      "markup": 7639,
-      "markup_pct": 6.1,
+      "gold_value": 125533,
+      "markup": 7734,
+      "markup_pct": 6.2,
       "gst": 3998,
       "per_10g_999": 137265,
       "seller_gold_value": 128140,
       "seller_making": 5127,
-      "price_checked_at": "2026-12-17T11:00:52+05:30",
+      "price_checked_at": "2026-12-17T11:31:04+05:30",
       "vs_lowest": 2594
     },
     {
@@ -95,16 +95,31 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 137557,
-      "gold_value": 125125,
-      "markup": 8426,
-      "markup_pct": 6.7,
+      "gold_value": 125030,
+      "markup": 8520,
+      "markup_pct": 6.8,
       "gst": 4007,
       "per_10g_999": 138110,
       "seller_gold_value": 127190,
       "seller_making": 6360,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-17T11:00:52+05:30",
+      "price_checked_at": "2026-12-17T11:31:04+05:30",
       "vs_lowest": 3439
+    },
+    {
+      "seller": "MMTC-PAMP (via Flipkart)",
+      "product": "10g 24K Lakshmi Gold Bar",
+      "url": "https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
+      "weight_g": 10.0,
+      "purity": 999.9,
+      "final_price": 141050,
+      "gold_value": 125646,
+      "markup": 11296,
+      "markup_pct": 9.0,
+      "gst": 4108,
+      "per_10g_999": 140923,
+      "price_checked_at": "2026-12-17T11:31:04+05:30",
+      "vs_lowest": 6252
     }
   ],
   "link_only": [
@@ -118,11 +133,6 @@
   "failed": [
     {
       "seller": "CaratLane",
-      "error": "no price found on the page",
-      "using_last_good_price": false
-    },
-    {
-      "seller": "MMTC-PAMP (via Flipkart)",
       "error": "no price found on the page",
       "using_last_good_price": false
     }
