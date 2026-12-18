@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:31:01+05:30",
+  "updated_at": "2026-12-19T03:00:50+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 125401.0
@@ -19,7 +19,7 @@
       "per_10g_999": 134135,
       "seller_gold_value": 125200,
       "seller_making": 4507,
-      "price_checked_at": "2026-12-19T02:31:01+05:30",
+      "price_checked_at": "2026-12-19T03:00:50+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,8 +34,26 @@
       "markup_pct": 5.4,
       "gst": 3948,
       "per_10g_999": 136082,
-      "price_checked_at": "2026-12-19T02:31:01+05:30",
+      "price_checked_at": "2026-12-19T03:00:50+05:30",
       "vs_lowest": 1947
+    },
+    {
+      "seller": "Malabar Gold & Diamonds",
+      "product": "10g 24K Laxmi Coin MGLX999P10G",
+      "url": "https://www.malabargoldanddiamonds.com/in/pan-india/en/product/malabar-gold-24k-999-purity-10g-laxmi-coin-mglx999p10g.html?sku=CO-521137&barcode=100036972824",
+      "weight_g": 10.0,
+      "purity": 999.0,
+      "final_price": 136299,
+      "gold_value": 125401,
+      "markup": 6929,
+      "markup_pct": 5.5,
+      "gst": 3970,
+      "per_10g_999": 136299,
+      "seller_gold_value": 127240,
+      "seller_making": 5090,
+      "in_stock": true,
+      "price_checked_at": "2026-12-19T03:00:50+05:30",
+      "vs_lowest": 2164
     },
     {
       "seller": "Joyalukkas",
@@ -50,26 +68,8 @@
       "gst": 3974,
       "per_10g_999": 136428,
       "in_stock": true,
-      "price_checked_at": "2026-12-19T02:31:01+05:30",
+      "price_checked_at": "2026-12-19T03:00:50+05:30",
       "vs_lowest": 2293
-    },
-    {
-      "seller": "Malabar Gold & Diamonds",
-      "product": "10g 24K Laxmi Coin MGLX999P10G",
-      "url": "https://www.malabargoldanddiamonds.com/in/pan-india/en/product/malabar-gold-24k-999-purity-10g-laxmi-coin-mglx999p10g.html?sku=CO-521137&barcode=100036972824",
-      "weight_g": 10.0,
-      "purity": 999.0,
-      "final_price": 136589,
-      "gold_value": 125401,
-      "markup": 7209,
-      "markup_pct": 5.7,
-      "gst": 3978,
-      "per_10g_999": 136589,
-      "seller_gold_value": 127510,
-      "seller_making": 5100,
-      "in_stock": true,
-      "price_checked_at": "2026-12-19T02:31:01+05:30",
-      "vs_lowest": 2454
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -85,7 +85,7 @@
       "per_10g_999": 136857,
       "seller_gold_value": 127760,
       "seller_making": 5111,
-      "price_checked_at": "2026-12-19T02:31:01+05:30",
+      "price_checked_at": "2026-12-19T03:00:50+05:30",
       "vs_lowest": 2722
     },
     {
@@ -103,7 +103,7 @@
       "seller_gold_value": 127470,
       "seller_making": 6374,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-19T02:31:01+05:30",
+      "price_checked_at": "2026-12-19T03:00:50+05:30",
       "vs_lowest": 4279
     },
     {
@@ -118,7 +118,7 @@
       "markup_pct": 7.8,
       "gst": 4061,
       "per_10g_999": 139295,
-      "price_checked_at": "2026-12-19T02:31:01+05:30",
+      "price_checked_at": "2026-12-19T03:00:50+05:30",
       "vs_lowest": 5160
     }
   ],
