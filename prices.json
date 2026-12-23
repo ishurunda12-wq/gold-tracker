@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:31:03+05:30",
+  "updated_at": "2026-12-23T08:01:00+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 123666.0
@@ -19,7 +19,7 @@
       "per_10g_999": 132314,
       "seller_gold_value": 123500,
       "seller_making": 4446,
-      "price_checked_at": "2026-12-23T07:31:03+05:30",
+      "price_checked_at": "2026-12-23T08:01:00+05:30",
       "vs_lowest": 0
     },
     {
@@ -34,7 +34,7 @@
       "markup_pct": 4.9,
       "gst": 3877,
       "per_10g_999": 133650,
-      "price_checked_at": "2026-12-23T07:31:03+05:30",
+      "price_checked_at": "2026-12-23T08:01:00+05:30",
       "vs_lowest": 1336
     },
     {
@@ -52,7 +52,7 @@
       "seller_gold_value": 125770,
       "seller_making": 5031,
       "in_stock": true,
-      "price_checked_at": "2026-12-23T07:31:03+05:30",
+      "price_checked_at": "2026-12-23T08:01:00+05:30",
       "vs_lowest": 2411
     },
     {
@@ -68,7 +68,7 @@
       "gst": 3928,
       "per_10g_999": 134853,
       "in_stock": true,
-      "price_checked_at": "2026-12-23T07:31:03+05:30",
+      "price_checked_at": "2026-12-23T08:01:00+05:30",
       "vs_lowest": 2539
     },
     {
@@ -85,7 +85,7 @@
       "per_10g_999": 135271,
       "seller_gold_value": 126280,
       "seller_making": 5052,
-      "price_checked_at": "2026-12-23T07:31:03+05:30",
+      "price_checked_at": "2026-12-23T08:01:00+05:30",
       "vs_lowest": 2957
     },
     {
@@ -103,7 +103,7 @@
       "seller_gold_value": 125390,
       "seller_making": 6270,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-23T07:31:03+05:30",
+      "price_checked_at": "2026-12-23T08:01:00+05:30",
       "vs_lowest": 3841
     },
     {
@@ -118,7 +118,7 @@
       "markup_pct": 7.5,
       "gst": 3993,
       "per_10g_999": 136957,
-      "price_checked_at": "2026-12-23T07:31:03+05:30",
+      "price_checked_at": "2026-12-23T08:01:00+05:30",
       "vs_lowest": 4643
     }
   ],
@@ -133,7 +133,7 @@
   "failed": [
     {
       "seller": "CaratLane",
-      "error": "no price found on the page",
+      "error": "500 Server Error: Internal Server Error for url: https://www.caratlane.com/gold-coins/10g-24kt-plain-gold-coin-gc00030-4y0000.html",
       "using_last_good_price": false
     }
   ],
