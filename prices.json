@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T20:00:52+05:30",
+  "updated_at": "2026-12-28T20:31:06+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 124300.0
+    "price_per_10g": 124305.0
   },
   "sellers": [
     {
@@ -12,31 +12,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 132745,
-      "gold_value": 123802,
-      "markup": 5076,
+      "gold_value": 123807,
+      "markup": 5071,
       "markup_pct": 4.1,
       "gst": 3866,
       "per_10g_999": 133278,
       "seller_gold_value": 124400,
       "seller_making": 4478,
-      "price_checked_at": "2026-12-28T20:00:52+05:30",
+      "price_checked_at": "2026-12-28T20:31:06+05:30",
       "vs_lowest": 0
-    },
-    {
-      "seller": "BlueStone",
-      "product": "10g 24K Gold Coin",
-      "url": "https://www.bluestone.com/gold+coins/10-gram-24-kt-gold-coin~5923.html",
-      "weight_g": 10.0,
-      "purity": 995.0,
-      "final_price": 134191,
-      "gold_value": 123802,
-      "markup": 6480,
-      "markup_pct": 5.2,
-      "gst": 3908,
-      "per_10g_999": 134730,
-      "price_checked_at": "2026-12-28T17:31:02+05:30",
-      "stale": true,
-      "vs_lowest": 1452
     },
     {
       "seller": "Joyalukkas",
@@ -45,13 +29,13 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 134918,
-      "gold_value": 124300,
-      "markup": 6688,
+      "gold_value": 124305,
+      "markup": 6683,
       "markup_pct": 5.4,
       "gst": 3930,
       "per_10g_999": 134918,
       "in_stock": true,
-      "price_checked_at": "2026-12-28T20:00:52+05:30",
+      "price_checked_at": "2026-12-28T20:31:06+05:30",
       "vs_lowest": 1640
     },
     {
@@ -61,15 +45,15 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 136182,
-      "gold_value": 124300,
-      "markup": 7915,
+      "gold_value": 124305,
+      "markup": 7910,
       "markup_pct": 6.4,
       "gst": 3966,
       "per_10g_999": 136182,
       "seller_gold_value": 127130,
       "seller_making": 5085,
       "in_stock": true,
-      "price_checked_at": "2026-12-28T20:00:52+05:30",
+      "price_checked_at": "2026-12-28T20:31:06+05:30",
       "vs_lowest": 2904
     },
     {
@@ -79,14 +63,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 136439,
-      "gold_value": 124300,
-      "markup": 8165,
+      "gold_value": 124305,
+      "markup": 8160,
       "markup_pct": 6.6,
       "gst": 3974,
       "per_10g_999": 136439,
       "seller_gold_value": 127370,
       "seller_making": 5096,
-      "price_checked_at": "2026-12-28T20:00:52+05:30",
+      "price_checked_at": "2026-12-28T20:31:06+05:30",
       "vs_lowest": 3161
     },
     {
@@ -96,15 +80,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 136843,
-      "gold_value": 123802,
-      "markup": 9055,
+      "gold_value": 123807,
+      "markup": 9050,
       "markup_pct": 7.3,
       "gst": 3986,
       "per_10g_999": 137393,
       "seller_gold_value": 126530,
       "seller_making": 6327,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-28T20:00:52+05:30",
+      "price_checked_at": "2026-12-28T20:31:06+05:30",
       "vs_lowest": 4115
     },
     {
@@ -114,12 +98,12 @@
       "weight_g": 10.0,
       "purity": 999.9,
       "final_price": 138600,
-      "gold_value": 124412,
-      "markup": 10151,
+      "gold_value": 124417,
+      "markup": 10146,
       "markup_pct": 8.2,
       "gst": 4037,
       "per_10g_999": 138475,
-      "price_checked_at": "2026-12-28T20:00:52+05:30",
+      "price_checked_at": "2026-12-28T20:31:06+05:30",
       "vs_lowest": 5197
     }
   ],
@@ -140,9 +124,11 @@
     {
       "seller": "BlueStone",
       "error": "no price found on the page",
-      "using_last_good_price": true
+      "using_last_good_price": false
     }
   ],
   "skipped": [],
-  "alerts": []
+  "alerts": [
+    "BlueStone"
+  ]
 }
