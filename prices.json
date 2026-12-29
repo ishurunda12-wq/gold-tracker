@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:00:54+05:30",
+  "updated_at": "2026-12-29T08:31:08+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 123938.0
@@ -19,7 +19,7 @@
       "per_10g_999": 133278,
       "seller_gold_value": 124400,
       "seller_making": 4478,
-      "price_checked_at": "2026-12-29T08:00:54+05:30",
+      "price_checked_at": "2026-12-29T08:31:08+05:30",
       "vs_lowest": 0
     },
     {
@@ -35,7 +35,7 @@
       "gst": 3930,
       "per_10g_999": 134918,
       "in_stock": true,
-      "price_checked_at": "2026-12-29T08:00:54+05:30",
+      "price_checked_at": "2026-12-29T08:31:08+05:30",
       "vs_lowest": 1640
     },
     {
@@ -52,7 +52,7 @@
       "per_10g_999": 136439,
       "seller_gold_value": 127370,
       "seller_making": 5096,
-      "price_checked_at": "2026-12-29T08:00:54+05:30",
+      "price_checked_at": "2026-12-29T08:31:08+05:30",
       "vs_lowest": 3161
     },
     {
@@ -70,24 +70,8 @@
       "seller_gold_value": 126530,
       "seller_making": 6327,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-29T08:00:54+05:30",
+      "price_checked_at": "2026-12-29T08:31:08+05:30",
       "vs_lowest": 4115
-    },
-    {
-      "seller": "CaratLane",
-      "product": "10g 24K Plain Gold Coin",
-      "url": "https://www.caratlane.com/gold-coins/10g-24kt-plain-gold-coin-gc00030-4y0000.html",
-      "weight_g": 10.0,
-      "purity": 995.0,
-      "final_price": 137060,
-      "gold_value": 123442,
-      "markup": 9626,
-      "markup_pct": 7.8,
-      "gst": 3992,
-      "per_10g_999": 137611,
-      "price_checked_at": "2026-12-29T05:00:55+05:30",
-      "stale": true,
-      "vs_lowest": 4333
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -101,7 +85,7 @@
       "markup_pct": 8.5,
       "gst": 4037,
       "per_10g_999": 138475,
-      "price_checked_at": "2026-12-29T08:00:54+05:30",
+      "price_checked_at": "2026-12-29T08:31:08+05:30",
       "vs_lowest": 5197
     }
   ],
@@ -122,7 +106,7 @@
     {
       "seller": "CaratLane",
       "error": "no price found on the page",
-      "using_last_good_price": true
+      "using_last_good_price": false
     },
     {
       "seller": "BlueStone",
@@ -131,5 +115,7 @@
     }
   ],
   "skipped": [],
-  "alerts": []
+  "alerts": [
+    "CaratLane"
+  ]
 }
