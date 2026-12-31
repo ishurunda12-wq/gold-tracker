@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:00:58+05:30",
+  "updated_at": "2026-12-31T07:31:06+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 122793.0
@@ -19,7 +19,7 @@
       "per_10g_999": 132207,
       "seller_gold_value": 123400,
       "seller_making": 4442,
-      "price_checked_at": "2026-12-31T07:00:58+05:30",
+      "price_checked_at": "2026-12-31T07:31:06+05:30",
       "vs_lowest": 0
     },
     {
@@ -35,7 +35,7 @@
       "gst": 3909,
       "per_10g_999": 134211,
       "in_stock": true,
-      "price_checked_at": "2026-12-31T07:00:58+05:30",
+      "price_checked_at": "2026-12-31T07:31:06+05:30",
       "vs_lowest": 2004
     },
     {
@@ -53,7 +53,7 @@
       "seller_gold_value": 124830,
       "seller_making": 6242,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-31T07:00:58+05:30",
+      "price_checked_at": "2026-12-31T07:31:06+05:30",
       "vs_lowest": 3341
     },
     {
@@ -70,7 +70,7 @@
       "per_10g_999": 136300,
       "seller_gold_value": 127240,
       "seller_making": 5091,
-      "price_checked_at": "2026-12-31T07:00:58+05:30",
+      "price_checked_at": "2026-12-31T07:31:06+05:30",
       "vs_lowest": 4093
     },
     {
@@ -85,7 +85,7 @@
       "markup_pct": 8.3,
       "gst": 3992,
       "per_10g_999": 136927,
-      "price_checked_at": "2026-12-31T07:00:58+05:30",
+      "price_checked_at": "2026-12-31T07:31:06+05:30",
       "vs_lowest": 4720
     }
   ],
@@ -110,7 +110,7 @@
     },
     {
       "seller": "BlueStone",
-      "error": "HTTPSConnectionPool(host='www.bluestone.com', port=443): Read timed out. (read timeout=20)",
+      "error": "no price found on the page",
       "using_last_good_price": false
     }
   ],
