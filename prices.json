@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:00:50+05:30",
+  "updated_at": "2026-12-31T17:30:58+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 122848.0
@@ -19,7 +19,7 @@
       "per_10g_999": 133064,
       "seller_gold_value": 124200,
       "seller_making": 4471,
-      "price_checked_at": "2026-12-31T17:00:50+05:30",
+      "price_checked_at": "2026-12-31T17:30:58+05:30",
       "vs_lowest": 0
     },
     {
@@ -35,7 +35,7 @@
       "gst": 3931,
       "per_10g_999": 134971,
       "in_stock": true,
-      "price_checked_at": "2026-12-31T17:00:50+05:30",
+      "price_checked_at": "2026-12-31T17:30:58+05:30",
       "vs_lowest": 1907
     },
     {
@@ -52,7 +52,7 @@
       "per_10g_999": 135069,
       "seller_gold_value": 126090,
       "seller_making": 5045,
-      "price_checked_at": "2026-12-31T17:00:50+05:30",
+      "price_checked_at": "2026-12-31T17:30:58+05:30",
       "vs_lowest": 2005
     },
     {
@@ -61,17 +61,17 @@
       "url": "https://sencogoldanddiamonds.com/jewellery/10g-laxmi-24k-(995)-yellow-gold-precious-coin",
       "weight_g": 10.0,
       "purity": 995.0,
-      "final_price": 135718,
+      "final_price": 134961,
       "gold_value": 122356,
-      "markup": 9409,
-      "markup_pct": 7.7,
-      "gst": 3953,
-      "per_10g_999": 136264,
-      "seller_gold_value": 125490,
-      "seller_making": 6275,
+      "markup": 8674,
+      "markup_pct": 7.1,
+      "gst": 3931,
+      "per_10g_999": 135504,
+      "seller_gold_value": 124790,
+      "seller_making": 6240,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-31T17:00:50+05:30",
-      "vs_lowest": 3200
+      "price_checked_at": "2026-12-31T17:30:58+05:30",
+      "vs_lowest": 2440
     },
     {
       "seller": "MMTC-PAMP (via Flipkart)",
@@ -85,7 +85,7 @@
       "markup_pct": 9.0,
       "gst": 4022,
       "per_10g_999": 137976,
-      "price_checked_at": "2026-12-31T17:00:50+05:30",
+      "price_checked_at": "2026-12-31T17:30:58+05:30",
       "vs_lowest": 4912
     }
   ],
