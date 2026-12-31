@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:31:03+05:30",
+  "updated_at": "2026-12-31T20:00:47+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
     "price_per_10g": 122848.0
@@ -19,7 +19,7 @@
       "per_10g_999": 133064,
       "seller_gold_value": 124200,
       "seller_making": 4471,
-      "price_checked_at": "2026-12-31T19:31:03+05:30",
+      "price_checked_at": "2026-12-31T20:00:47+05:30",
       "vs_lowest": 0
     },
     {
@@ -35,8 +35,7 @@
       "gst": 3931,
       "per_10g_999": 134971,
       "in_stock": true,
-      "price_checked_at": "2026-12-31T19:00:57+05:30",
-      "stale": true,
+      "price_checked_at": "2026-12-31T20:00:47+05:30",
       "vs_lowest": 1907
     },
     {
@@ -53,7 +52,7 @@
       "per_10g_999": 135069,
       "seller_gold_value": 126090,
       "seller_making": 5045,
-      "price_checked_at": "2026-12-31T19:31:03+05:30",
+      "price_checked_at": "2026-12-31T20:00:47+05:30",
       "vs_lowest": 2005
     },
     {
@@ -71,7 +70,7 @@
       "seller_gold_value": 124790,
       "seller_making": 6240,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-31T19:31:03+05:30",
+      "price_checked_at": "2026-12-31T20:00:47+05:30",
       "vs_lowest": 2440
     },
     {
@@ -86,7 +85,7 @@
       "markup_pct": 9.0,
       "gst": 4022,
       "per_10g_999": 137976,
-      "price_checked_at": "2026-12-31T19:31:03+05:30",
+      "price_checked_at": "2026-12-31T20:00:47+05:30",
       "vs_lowest": 4912
     }
   ],
@@ -108,11 +107,6 @@
       "seller": "CaratLane",
       "error": "no price found on the page",
       "using_last_good_price": false
-    },
-    {
-      "seller": "Joyalukkas",
-      "error": "Expecting value: line 1 column 1 (char 0)",
-      "using_last_good_price": true
     },
     {
       "seller": "BlueStone",
