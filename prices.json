@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T10:31:03+05:30",
+  "updated_at": "2026-12-31T11:00:53+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN31DEC26FUT",
-    "price_per_10g": 124125.0
+    "price_per_10g": 123690.0
   },
   "sellers": [
     {
@@ -12,14 +12,14 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 131678,
-      "gold_value": 123628,
-      "markup": 4214,
-      "markup_pct": 3.4,
+      "gold_value": 123195,
+      "markup": 4648,
+      "markup_pct": 3.8,
       "gst": 3835,
       "per_10g_999": 132207,
       "seller_gold_value": 123400,
       "seller_making": 4442,
-      "price_checked_at": "2026-12-31T10:31:03+05:30",
+      "price_checked_at": "2026-12-31T11:00:53+05:30",
       "vs_lowest": 0
     },
     {
@@ -28,15 +28,15 @@
       "url": "https://www.joyalukkas.in/10-gram-flower-gold-bar-bn21005636.html",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 134211,
-      "gold_value": 124125,
-      "markup": 6177,
-      "markup_pct": 5.0,
-      "gst": 3909,
-      "per_10g_999": 134211,
+      "final_price": 134971,
+      "gold_value": 123690,
+      "markup": 7350,
+      "markup_pct": 5.9,
+      "gst": 3931,
+      "per_10g_999": 134971,
       "in_stock": true,
-      "price_checked_at": "2026-12-31T10:31:03+05:30",
-      "vs_lowest": 2004
+      "price_checked_at": "2026-12-31T11:00:53+05:30",
+      "vs_lowest": 2764
     },
     {
       "seller": "Kalyan Jewellers (Candere)",
@@ -45,14 +45,14 @@
       "weight_g": 10.0,
       "purity": 999.0,
       "final_price": 135069,
-      "gold_value": 124125,
-      "markup": 7010,
-      "markup_pct": 5.6,
+      "gold_value": 123690,
+      "markup": 7445,
+      "markup_pct": 6.0,
       "gst": 3934,
       "per_10g_999": 135069,
       "seller_gold_value": 126090,
       "seller_making": 5045,
-      "price_checked_at": "2026-12-31T10:31:03+05:30",
+      "price_checked_at": "2026-12-31T11:00:53+05:30",
       "vs_lowest": 2862
     },
     {
@@ -62,15 +62,15 @@
       "weight_g": 10.0,
       "purity": 995.0,
       "final_price": 135005,
-      "gold_value": 123628,
-      "markup": 7445,
-      "markup_pct": 6.0,
+      "gold_value": 123195,
+      "markup": 7878,
+      "markup_pct": 6.4,
       "gst": 3932,
       "per_10g_999": 135548,
       "seller_gold_value": 124830,
       "seller_making": 6242,
       "making_label": "making_charge_value",
-      "price_checked_at": "2026-12-31T10:31:03+05:30",
+      "price_checked_at": "2026-12-31T11:00:53+05:30",
       "vs_lowest": 3341
     },
     {
@@ -79,14 +79,14 @@
       "url": "https://www.flipkart.com/mmtc-pamp-india-pvt-ltd-lakshmi-24-9999-k-10-g-yellow-gold-bar/p/itm76c3c87cc9616",
       "weight_g": 10.0,
       "purity": 999.9,
-      "final_price": 137050,
-      "gold_value": 124237,
-      "markup": 8821,
-      "markup_pct": 7.1,
-      "gst": 3992,
-      "per_10g_999": 136927,
-      "price_checked_at": "2026-12-31T10:31:03+05:30",
-      "vs_lowest": 4720
+      "final_price": 138100,
+      "gold_value": 123801,
+      "markup": 10276,
+      "markup_pct": 8.3,
+      "gst": 4022,
+      "per_10g_999": 137976,
+      "price_checked_at": "2026-12-31T11:00:53+05:30",
+      "vs_lowest": 5769
     }
   ],
   "link_only": [
