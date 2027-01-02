@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:00:46+05:30",
+  "updated_at": "2027-01-02T10:30:59+05:30",
   "mcx": {
     "contract": "MCX_GOLDTEN29JAN27FUT",
     "price_per_10g": 125000.0
@@ -19,7 +19,7 @@
       "per_10g_999": 132743,
       "seller_gold_value": 123900,
       "seller_making": 4460,
-      "price_checked_at": "2027-01-02T10:00:46+05:30",
+      "price_checked_at": "2027-01-02T10:30:59+05:30",
       "vs_lowest": 0
     },
     {
@@ -37,7 +37,7 @@
       "seller_gold_value": 125710,
       "seller_making": 5028,
       "in_stock": true,
-      "price_checked_at": "2027-01-02T10:00:46+05:30",
+      "price_checked_at": "2027-01-02T10:30:59+05:30",
       "vs_lowest": 1918
     },
     {
@@ -53,7 +53,7 @@
       "gst": 3926,
       "per_10g_999": 134800,
       "in_stock": true,
-      "price_checked_at": "2027-01-02T10:00:46+05:30",
+      "price_checked_at": "2027-01-02T10:30:59+05:30",
       "vs_lowest": 2057
     },
     {
@@ -62,16 +62,16 @@
       "url": "https://www.candere.com/10-gram-24k-swastik-gold-coin.html",
       "weight_g": 10.0,
       "purity": 999.0,
-      "final_price": 135069,
+      "final_price": 135539,
       "gold_value": 125000,
-      "markup": 6135,
-      "markup_pct": 4.9,
-      "gst": 3934,
-      "per_10g_999": 135069,
-      "seller_gold_value": 126090,
-      "seller_making": 5045,
-      "price_checked_at": "2027-01-02T10:00:46+05:30",
-      "vs_lowest": 2326
+      "markup": 6591,
+      "markup_pct": 5.3,
+      "gst": 3948,
+      "per_10g_999": 135539,
+      "seller_gold_value": 126530,
+      "seller_making": 5062,
+      "price_checked_at": "2027-01-02T10:30:59+05:30",
+      "vs_lowest": 2796
     },
     {
       "seller": "Senco Gold",
@@ -88,7 +88,7 @@
       "seller_gold_value": 125590,
       "seller_making": 6280,
       "making_label": "making_charge_value",
-      "price_checked_at": "2027-01-02T10:00:46+05:30",
+      "price_checked_at": "2027-01-02T10:30:59+05:30",
       "vs_lowest": 3630
     },
     {
@@ -103,7 +103,7 @@
       "markup_pct": 6.3,
       "gst": 3990,
       "per_10g_999": 136877,
-      "price_checked_at": "2027-01-02T10:00:46+05:30",
+      "price_checked_at": "2027-01-02T10:30:59+05:30",
       "vs_lowest": 4134
     }
   ],
